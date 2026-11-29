@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:00:48Z",
+ "updated": "2026-11-29T19:16:52Z",
  "count": 299,
  "events": [
   {
@@ -525,7 +525,7 @@
     }
    ],
    "hasHorari": true,
-   "modified": "2026-11-27 09:08:09"
+   "modified": "2026-11-29 20:11:04"
   },
   {
    "id": 87358,
@@ -698,7 +698,7 @@
    "organizer": "Zona Vip Events",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-09-14 14:47:02"
+   "modified": "2026-11-29 20:15:56"
   },
   {
    "id": 86653,
@@ -717,7 +717,7 @@
    "organizer": "Consell Esportiu de la Selva",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-23 17:04:57"
+   "modified": "2026-11-29 20:15:28"
   },
   {
    "id": 83653,
