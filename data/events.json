@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T19:16:52Z",
- "count": 299,
+ "updated": "2026-11-29T20:14:03Z",
+ "count": 298,
  "events": [
   {
    "id": 87830,
@@ -720,25 +720,6 @@
    "modified": "2026-11-29 20:15:28"
   },
   {
-   "id": 83653,
-   "title": "CIC Alcobendas-Comunidad de Madrid",
-   "url": "https://fcatletisme.cat/event/cic-alcobendas-comunidad-de-madrid/",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "time": null,
-   "modalitats": [
-    "Cros"
-   ],
-   "cats": [],
-   "championship": false,
-   "venue": "Alcobendas (Madrid)",
-   "address": "",
-   "organizer": null,
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-09-14 14:56:37"
-  },
-  {
    "id": 87359,
    "title": "Control de Promoció FCA Sub 12-14 ST",
    "url": "https://fcatletisme.cat/event/control-de-promocio-fca-sub-12-14-st/",
@@ -847,7 +828,7 @@
     }
    ],
    "hasHorari": true,
-   "modified": "2026-11-27 11:05:55"
+   "modified": "2026-11-29 20:41:47"
   },
   {
    "id": 87551,
