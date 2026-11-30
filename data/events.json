@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:57:53Z",
+ "updated": "2026-11-30T09:45:01Z",
  "count": 289,
  "events": [
   {
@@ -363,7 +363,7 @@
    "organizer": "Real Federación Española de Atletismo",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-10 13:51:01"
+   "modified": "2026-11-30 10:43:01"
   },
   {
    "id": 83655,
@@ -385,7 +385,7 @@
    "organizer": "Real Federación Española de Atletismo",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-10 13:36:27"
+   "modified": "2026-11-30 10:19:22"
   },
   {
    "id": 87354,
@@ -415,7 +415,7 @@
     }
    ],
    "hasHorari": true,
-   "modified": "2026-11-27 15:43:50"
+   "modified": "2026-11-30 10:20:27"
   },
   {
    "id": 87356,
@@ -4298,6 +4298,25 @@
    "modified": "2026-11-05 11:44:47"
   },
   {
+   "id": 89531,
+   "title": "Campionat de Catalunya de Clubs (2a Jornada)",
+   "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-clubs-2a-jornada-2/",
+   "start": "2027-05-01",
+   "end": "2027-05-02",
+   "time": null,
+   "modalitats": [
+    "Aire Lliure"
+   ],
+   "cats": [],
+   "championship": true,
+   "venue": "a designar",
+   "address": "",
+   "organizer": null,
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-11-30 10:26:53"
+  },
+  {
    "id": 89560,
    "title": "Control Sub16-18 (4a Jornada)",
    "url": "https://fcatletisme.cat/event/control-sub16-18-4a-jornada/",
@@ -4338,25 +4357,6 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-11-05 11:44:48"
-  },
-  {
-   "id": 89531,
-   "title": "Campionat de Catalunya de Clubs (2a Jornada)",
-   "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-clubs-2a-jornada-2/",
-   "start": "2027-05-02",
-   "end": "2027-05-02",
-   "time": null,
-   "modalitats": [
-    "Aire Lliure"
-   ],
-   "cats": [],
-   "championship": true,
-   "venue": "a designar",
-   "address": "",
-   "organizer": null,
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-17 17:27:15"
   },
   {
    "id": 89562,
