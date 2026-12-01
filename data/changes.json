@@ -1,5 +1,31 @@
 [
  {
+  "at": "2026-12-01T13:25:19Z",
+  "type": "eliminada",
+  "id": 83625,
+  "title": "LXII Nationale-Nederlanden San Silvestre Vallecana",
+  "start": "2026-12-31",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": null,
+  "url": "https://fcatletisme.cat/event/lxii-nationale-nederlanden-san-silvestre-vallecana/"
+ },
+ {
+  "at": "2026-12-01T13:25:19Z",
+  "type": "eliminada",
+  "id": 83629,
+  "title": "XLVI Cross Internacional de Venta de Baños",
+  "start": "2026-12-20",
+  "cats": [],
+  "modalitats": [
+   "Cros"
+  ],
+  "detail": null,
+  "url": "https://fcatletisme.cat/event/xlvi-cross-internacional-de-venta-de-banos/"
+ },
+ {
   "at": "2026-12-01T10:53:57Z",
   "type": "eliminada",
   "id": 86658,

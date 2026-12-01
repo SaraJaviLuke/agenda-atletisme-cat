@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T10:53:57Z",
- "count": 289,
+ "updated": "2026-12-01T13:25:19Z",
+ "count": 287,
  "events": [
   {
    "id": 87349,
@@ -1496,25 +1496,6 @@
    "modified": "2026-11-13 12:31:36"
   },
   {
-   "id": 83629,
-   "title": "XLVI Cross Internacional de Venta de Baños",
-   "url": "https://fcatletisme.cat/event/xlvi-cross-internacional-de-venta-de-banos/",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "time": null,
-   "modalitats": [
-    "Cros"
-   ],
-   "cats": [],
-   "championship": false,
-   "venue": "Venta de Baños (Palencia)",
-   "address": "",
-   "organizer": null,
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-09-14 14:50:03"
-  },
-  {
    "id": 83089,
    "title": "43a Cursa de l’Indiot – Mollerussa (5 i 10 Km)",
    "url": "https://fcatletisme.cat/event/43a-cursa-de-lindiot-mollerussa-5-i-10-km/",
@@ -1570,25 +1551,6 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-11-10 10:34:34"
-  },
-  {
-   "id": 83625,
-   "title": "LXII Nationale-Nederlanden San Silvestre Vallecana",
-   "url": "https://fcatletisme.cat/event/lxii-nationale-nederlanden-san-silvestre-vallecana/",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "time": null,
-   "modalitats": [
-    "Ruta"
-   ],
-   "cats": [],
-   "championship": false,
-   "venue": "Madrid",
-   "address": "",
-   "organizer": null,
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-09-14 14:50:04"
   },
   {
    "id": 87382,
