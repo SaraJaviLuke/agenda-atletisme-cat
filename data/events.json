@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:37:56Z",
+ "updated": "2026-12-01T10:53:57Z",
  "count": 289,
  "events": [
   {
@@ -307,7 +307,7 @@
     }
    ],
    "hasHorari": true,
-   "modified": "2026-11-27 09:19:49"
+   "modified": "2026-12-01 09:28:10"
   },
   {
    "id": 87357,
@@ -988,7 +988,7 @@
    "organizer": "Unió Colomenca At.",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-05 11:43:58"
+   "modified": "2026-12-01 09:38:17"
   },
   {
    "id": 87372,
@@ -1067,25 +1067,6 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-11-09 09:08:17"
-  },
-  {
-   "id": 86658,
-   "title": "43è Cros de Vila-seca",
-   "url": "https://fcatletisme.cat/event/43e-cros-de-vila-seca/",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "time": null,
-   "modalitats": [
-    "Cros"
-   ],
-   "cats": [],
-   "championship": false,
-   "venue": "Vila-seca",
-   "address": "",
-   "organizer": "CA Vila-seca",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-09-14 14:47:07"
   },
   {
    "id": 86655,
@@ -1382,6 +1363,26 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-11-11 11:31:38"
+  },
+  {
+   "id": 90208,
+   "title": "Trofeu Nadal CN Reus Ploms",
+   "url": "https://fcatletisme.cat/event/trofeu-nadal-cn-reus-ploms-6/",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "time": null,
+   "modalitats": [
+    "Aire Lliure",
+    "Promoció"
+   ],
+   "cats": [],
+   "championship": false,
+   "venue": "Reus (Estadi Club Natació Reus Ploms)",
+   "address": "Avinguda Marià Fortuny, 5, 43204",
+   "organizer": "CN Reus Ploms",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-01 09:40:20"
   },
   {
    "id": 87557,

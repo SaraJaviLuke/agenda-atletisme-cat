@@ -1,5 +1,32 @@
 [
  {
+  "at": "2026-12-01T10:53:57Z",
+  "type": "eliminada",
+  "id": 86658,
+  "title": "43è Cros de Vila-seca",
+  "start": "2026-12-13",
+  "cats": [],
+  "modalitats": [
+   "Cros"
+  ],
+  "detail": null,
+  "url": "https://fcatletisme.cat/event/43e-cros-de-vila-seca/"
+ },
+ {
+  "at": "2026-12-01T10:53:57Z",
+  "type": "nova",
+  "id": 90208,
+  "title": "Trofeu Nadal CN Reus Ploms",
+  "start": "2026-12-19",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Reus (Estadi Club Natació Reus Ploms)",
+  "url": "https://fcatletisme.cat/event/trofeu-nadal-cn-reus-ploms-6/"
+ },
+ {
   "at": "2026-11-30T09:45:01Z",
   "type": "data",
   "id": 89531,
