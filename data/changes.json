@@ -1,5 +1,40 @@
 [
  {
+  "at": "2026-12-02T17:18:23Z",
+  "type": "lloc",
+  "id": 89507,
+  "title": "Campionat de Catalunya de Llançaments Llargs Sub18, Sub20, Sub23 i Absolut",
+  "start": "2027-02-13",
+  "cats": [
+   "sub18",
+   "sub20",
+   "sub23",
+   "absolut"
+  ],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Barcelona (Estadi Joan Serrahima)",
+  "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-llancaments-llargs-sub18-sub20-sub23-i-absolut/"
+ },
+ {
+  "at": "2026-12-02T17:18:23Z",
+  "type": "lloc",
+  "id": 89489,
+  "title": "1a Jornada Llançaments Llargs d’Hivern Sub14-16",
+  "start": "2027-01-16",
+  "cats": [
+   "sub16"
+  ],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Vilafranca del Penedès (Estadi Municipal)",
+  "url": "https://fcatletisme.cat/event/1a-jornada-llancaments-llargs-dhivern-sub14-16/"
+ },
+ {
   "at": "2026-12-02T11:32:51Z",
   "type": "eliminada",
   "id": 89511,
