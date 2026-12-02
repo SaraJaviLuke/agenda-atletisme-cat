@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:18:23Z",
+ "updated": "2026-12-02T20:20:20Z",
  "count": 285,
  "events": [
   {
@@ -1948,12 +1948,12 @@
    ],
    "cats": [],
    "championship": false,
-   "venue": "a designar",
-   "address": "",
-   "organizer": null,
+   "venue": "Vilafranca del Penedès (Estadi Municipal)",
+   "address": "Avinguda Catalunya, s/n, 08720",
+   "organizer": "CA Vilafranca",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-17 17:11:31"
+   "modified": "2026-12-02 18:19:00"
   },
   {
    "id": 87389,
