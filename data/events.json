@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T08:51:00Z",
- "count": 287,
+ "updated": "2026-12-02T11:32:51Z",
+ "count": 285,
  "events": [
   {
    "id": 87349,
@@ -707,7 +707,7 @@
    "organizer": "CA Vic",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-17 14:03:42"
+   "modified": "2026-12-02 12:08:53"
   },
   {
    "id": 87362,
@@ -725,9 +725,20 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-12 12:34:08"
+   "links": [
+    {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-2026-controlsfcasub8101214pc.pdf",
+     "type": "horari"
+    },
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261205-controlsfcasub1012pcinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-02 11:58:18"
   },
   {
    "id": 87364,
@@ -745,14 +756,25 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-12 12:34:00"
+   "links": [
+    {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-2026-controlsfcasub8101214pc.pdf",
+     "type": "horari"
+    },
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261205-controlsfcasub814pcinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-02 12:03:53"
   },
   {
    "id": 87363,
-   "title": "Control de Proves Combinades Sub 14 Femení ST",
-   "url": "https://fcatletisme.cat/event/control-de-proves-combinades-sub-14-femeni-st/",
+   "title": "Control de Proves Combinades Sub 14 ST",
+   "url": "https://fcatletisme.cat/event/control-de-proves-combinades-sub-14-st/",
    "start": "2026-12-05",
    "end": "2026-12-05",
    "time": null,
@@ -765,29 +787,20 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-18 11:53:23"
-  },
-  {
-   "id": 87365,
-   "title": "Control de Proves Combinades Sub 14 Masculí ST",
-   "url": "https://fcatletisme.cat/event/control-de-proves-combinades-sub-14-masculi-st/",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": null,
-   "modalitats": [
-    "Pista Coberta",
-    "Promoció"
+   "links": [
+    {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261205-controlcombinadessub14pc.pdf",
+     "type": "horari"
+    },
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261205-controlcombinadessub14pcinscrits.pdf",
+     "type": "inscrits"
+    }
    ],
-   "cats": [],
-   "championship": false,
-   "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
-   "address": "Camí de Can Quadres, 190 - Sabadell",
-   "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-18 11:53:18"
+   "hasHorari": true,
+   "modified": "2026-12-02 12:10:13"
   },
   {
    "id": 87366,
@@ -824,9 +837,15 @@
    "venue": "Figueres",
    "address": "",
    "organizer": "AA Mitja Marató de Figueres",
-   "links": [],
+   "links": [
+    {
+     "text": "Atletes inscrits Campionat Gironí de 10 Km",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261206-territgirona10kinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
    "hasHorari": false,
-   "modified": "2026-11-05 11:43:57"
+   "modified": "2026-12-02 11:32:54"
   },
   {
    "id": 87369,
@@ -926,7 +945,7 @@
    "organizer": "Cornellà At.",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-20 10:57:15"
+   "modified": "2026-12-02 11:05:38"
   },
   {
    "id": 87371,
@@ -1217,6 +1236,27 @@
    "modified": "2026-11-13 12:31:27"
   },
   {
+   "id": 87557,
+   "title": "1a Jornada Llançaments Llargs d’Hivern Absoluta",
+   "url": "https://fcatletisme.cat/event/1a-jornada-llancaments-llargs-dhivern-absoluta-2/",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "time": null,
+   "modalitats": [
+    "Aire Lliure"
+   ],
+   "cats": [
+    "absolut"
+   ],
+   "championship": false,
+   "venue": "Manresa (Estadi Municipal del Congost)",
+   "address": "Carretera de Sant Joan, s/n.",
+   "organizer": "Avinent CA Manresa",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-02 11:02:40"
+  },
+  {
    "id": 87555,
    "title": "2n Control d’Hivern CA Figueres",
    "url": "https://fcatletisme.cat/event/2n-control-dhivern-ca-figueres/",
@@ -1251,12 +1291,12 @@
     "sub20"
    ],
    "championship": false,
-   "venue": "a designar",
-   "address": "",
-   "organizer": null,
+   "venue": "Manresa (Estadi Municipal del Congost)",
+   "address": "Carretera de Sant Joan, s/n.",
+   "organizer": "Avinent CA Manresa",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-20 10:57:19"
+   "modified": "2026-12-02 11:05:34"
   },
   {
    "id": 83646,
@@ -1383,27 +1423,6 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-12-01 09:40:20"
-  },
-  {
-   "id": 87557,
-   "title": "1a Jornada Llançaments Llargs d’Hivern Absoluta",
-   "url": "https://fcatletisme.cat/event/1a-jornada-llancaments-llargs-dhivern-absoluta-2/",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "time": null,
-   "modalitats": [
-    "Aire Lliure"
-   ],
-   "cats": [
-    "absolut"
-   ],
-   "championship": false,
-   "venue": "a designar",
-   "address": "",
-   "organizer": null,
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-20 10:57:23"
   },
   {
    "id": 89987,
@@ -1656,7 +1675,7 @@
    "organizer": null,
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-20 10:57:27"
+   "modified": "2026-12-02 11:08:33"
   },
   {
    "id": 87386,
@@ -1715,7 +1734,7 @@
    "organizer": null,
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-20 10:57:32"
+   "modified": "2026-12-02 11:08:39"
   },
   {
    "id": 87388,
@@ -1805,7 +1824,7 @@
    "organizer": null,
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-20 10:57:36"
+   "modified": "2026-12-02 11:08:47"
   },
   {
    "id": 87559,
@@ -2021,7 +2040,7 @@
    "organizer": null,
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-20 10:57:41"
+   "modified": "2026-12-02 11:08:57"
   },
   {
    "id": 87396,
@@ -2150,7 +2169,7 @@
    "organizer": null,
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-20 10:57:45"
+   "modified": "2026-12-02 11:09:07"
   },
   {
    "id": 86664,
@@ -2238,7 +2257,7 @@
    "organizer": null,
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-20 10:57:49"
+   "modified": "2026-12-02 11:09:22"
   },
   {
    "id": 86665,
@@ -2427,7 +2446,7 @@
    "organizer": null,
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-20 10:57:54"
+   "modified": "2026-12-02 11:09:46"
   },
   {
    "id": 87406,
@@ -2698,6 +2717,28 @@
    "modified": "2026-11-17 17:14:51"
   },
   {
+   "id": 89509,
+   "title": "Campionat de Catalunya de Llançaments Llargs Sub16",
+   "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-llancaments-llargs-sub16/",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "time": null,
+   "modalitats": [
+    "Aire Lliure",
+    "Promoció"
+   ],
+   "cats": [
+    "sub16"
+   ],
+   "championship": true,
+   "venue": "a designar",
+   "address": "",
+   "organizer": null,
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-02 10:40:25"
+  },
+  {
    "id": 87411,
    "title": "Campionat de Catalunya de Proves Combinades Màster ST",
    "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-proves-combinades-master-st-2/",
@@ -2779,31 +2820,9 @@
    "modified": "2026-11-19 11:18:45"
   },
   {
-   "id": 89509,
-   "title": "Campionat de Catalunya de Llançaments Llargs Sub16",
-   "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-llancaments-llargs-sub16/",
-   "start": "2027-02-13",
-   "end": "2027-02-13",
-   "time": null,
-   "modalitats": [
-    "Aire Lliure",
-    "Promoció"
-   ],
-   "cats": [
-    "sub16"
-   ],
-   "championship": true,
-   "venue": "a designar",
-   "address": "",
-   "organizer": null,
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-17 17:16:04"
-  },
-  {
    "id": 89507,
-   "title": "Campionat de Catalunya de Llançaments Llargs Sub20, Sub23 i Absolut",
-   "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-llancaments-llargs-sub20-sub23-i-absolut/",
+   "title": "Campionat de Catalunya de Llançaments Llargs Sub18, Sub20, Sub23 i Absolut",
+   "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-llancaments-llargs-sub18-sub20-sub23-i-absolut/",
    "start": "2027-02-13",
    "end": "2027-02-14",
    "time": null,
@@ -2811,6 +2830,7 @@
     "Aire Lliure"
    ],
    "cats": [
+    "sub18",
     "sub20",
     "sub23",
     "absolut"
@@ -2821,7 +2841,7 @@
    "organizer": null,
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-17 17:15:36"
+   "modified": "2026-12-02 10:40:08"
   },
   {
    "id": 89045,
@@ -2909,28 +2929,6 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-11-05 11:44:21"
-  },
-  {
-   "id": 89511,
-   "title": "Campionat de Catalunya de Llançaments Llargs Sub18",
-   "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-llancaments-llargs-sub18/",
-   "start": "2027-02-14",
-   "end": "2027-02-14",
-   "time": null,
-   "modalitats": [
-    "Aire Lliure",
-    "Promoció"
-   ],
-   "cats": [
-    "sub18"
-   ],
-   "championship": true,
-   "venue": "a designar",
-   "address": "",
-   "organizer": null,
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-17 17:16:23"
   },
   {
    "id": 87422,

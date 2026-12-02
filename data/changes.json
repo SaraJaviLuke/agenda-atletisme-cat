@@ -1,5 +1,195 @@
 [
  {
+  "at": "2026-12-02T11:32:51Z",
+  "type": "eliminada",
+  "id": 89511,
+  "title": "Campionat de Catalunya de Llançaments Llargs Sub18",
+  "start": "2027-02-14",
+  "cats": [
+   "sub18"
+  ],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": null,
+  "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-llancaments-llargs-sub18/"
+ },
+ {
+  "at": "2026-12-02T11:32:51Z",
+  "type": "eliminada",
+  "id": 87365,
+  "title": "Control de Proves Combinades Sub 14 Masculí ST",
+  "start": "2026-12-05",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": null,
+  "url": "https://fcatletisme.cat/event/control-de-proves-combinades-sub-14-masculi-st/"
+ },
+ {
+  "at": "2026-12-02T11:32:51Z",
+  "type": "data",
+  "id": 89509,
+  "title": "Campionat de Catalunya de Llançaments Llargs Sub16",
+  "start": "2027-02-07",
+  "cats": [
+   "sub16"
+  ],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "2027-02-13 → 2027-02-07",
+  "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-llancaments-llargs-sub16/"
+ },
+ {
+  "at": "2026-12-02T11:32:51Z",
+  "type": "lloc",
+  "id": 87556,
+  "title": "3a Jornada Llançaments Llargs d’Hivern Sub 18-20",
+  "start": "2026-12-19",
+  "cats": [
+   "sub18",
+   "sub20"
+  ],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Manresa (Estadi Municipal del Congost)",
+  "url": "https://fcatletisme.cat/event/3a-jornada-llancaments-llargs-dhivern-sub-18-20-2/"
+ },
+ {
+  "at": "2026-12-02T11:32:51Z",
+  "type": "lloc",
+  "id": 87557,
+  "title": "1a Jornada Llançaments Llargs d’Hivern Absoluta",
+  "start": "2026-12-19",
+  "cats": [
+   "absolut"
+  ],
+  "modalitats": [
+   "Aire Lliure"
+  ],
+  "detail": "Manresa (Estadi Municipal del Congost)",
+  "url": "https://fcatletisme.cat/event/1a-jornada-llancaments-llargs-dhivern-absoluta-2/"
+ },
+ {
+  "at": "2026-12-02T11:32:51Z",
+  "type": "data",
+  "id": 87557,
+  "title": "1a Jornada Llançaments Llargs d’Hivern Absoluta",
+  "start": "2026-12-19",
+  "cats": [
+   "absolut"
+  ],
+  "modalitats": [
+   "Aire Lliure"
+  ],
+  "detail": "2026-12-20 → 2026-12-19",
+  "url": "https://fcatletisme.cat/event/1a-jornada-llancaments-llargs-dhivern-absoluta-2/"
+ },
+ {
+  "at": "2026-12-02T11:32:51Z",
+  "type": "inscrits",
+  "id": 87368,
+  "title": "10a Mitja Marató de Figueres i 10 Km de Figueres (Campionat Gironí de 10 Km)",
+  "start": "2026-12-06",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Atletes inscrits Campionat Gironí de 10 Km",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261206-territgirona10kinscrits.pdf"
+ },
+ {
+  "at": "2026-12-02T11:32:51Z",
+  "type": "inscrits",
+  "id": 87363,
+  "title": "Control de Proves Combinades Sub 14 ST",
+  "start": "2026-12-05",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261205-controlcombinadessub14pcinscrits.pdf"
+ },
+ {
+  "at": "2026-12-02T11:32:51Z",
+  "type": "horari",
+  "id": 87363,
+  "title": "Control de Proves Combinades Sub 14 ST",
+  "start": "2026-12-05",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261205-controlcombinadessub14pc.pdf"
+ },
+ {
+  "at": "2026-12-02T11:32:51Z",
+  "type": "inscrits",
+  "id": 87364,
+  "title": "Control de Promoció FCA Sub 8-14 ST",
+  "start": "2026-12-05",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261205-controlsfcasub814pcinscrits.pdf"
+ },
+ {
+  "at": "2026-12-02T11:32:51Z",
+  "type": "horari",
+  "id": 87364,
+  "title": "Control de Promoció FCA Sub 8-14 ST",
+  "start": "2026-12-05",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-2026-controlsfcasub8101214pc.pdf"
+ },
+ {
+  "at": "2026-12-02T11:32:51Z",
+  "type": "inscrits",
+  "id": 87362,
+  "title": "Control de Promoció FCA Sub 10-12 ST",
+  "start": "2026-12-05",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261205-controlsfcasub1012pcinscrits.pdf"
+ },
+ {
+  "at": "2026-12-02T11:32:51Z",
+  "type": "horari",
+  "id": 87362,
+  "title": "Control de Promoció FCA Sub 10-12 ST",
+  "start": "2026-12-05",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-2026-controlsfcasub8101214pc.pdf"
+ },
+ {
   "at": "2026-12-01T13:25:19Z",
   "type": "eliminada",
   "id": 83625,
