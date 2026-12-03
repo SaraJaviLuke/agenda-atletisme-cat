@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:36:38Z",
+ "updated": "2026-12-03T15:48:41Z",
  "count": 286,
  "events": [
   {
@@ -818,9 +818,20 @@
    "venue": "Girona (Estadi Palau Sacosta)",
    "address": "Creu de Palau - Av. Montilivi, 149 - Girona",
    "organizer": "GEiE Gironí",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-10 13:49:57"
+   "links": [
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261205-territpromociopreviespcgirona.pdf",
+     "type": "inscrits"
+    },
+    {
+     "text": "Resutats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70682",
+     "type": "directe"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-03 16:16:17"
   },
   {
    "id": 87368,

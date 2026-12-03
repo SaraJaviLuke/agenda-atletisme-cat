@@ -1,5 +1,33 @@
 [
  {
+  "at": "2026-12-03T15:48:41Z",
+  "type": "horari",
+  "id": 87366,
+  "title": "Jornades Prèvies Campionat per Delegacions Territorials de Girona, Lleida i Tarragona Pista Coberta Categories Promoció",
+  "start": "2026-12-05",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Resutats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70682"
+ },
+ {
+  "at": "2026-12-03T15:48:41Z",
+  "type": "inscrits",
+  "id": 87366,
+  "title": "Jornades Prèvies Campionat per Delegacions Territorials de Girona, Lleida i Tarragona Pista Coberta Categories Promoció",
+  "start": "2026-12-05",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261205-territpromociopreviespcgirona.pdf"
+ },
+ {
   "at": "2026-12-03T10:00:35Z",
   "type": "nova",
   "id": 90304,
