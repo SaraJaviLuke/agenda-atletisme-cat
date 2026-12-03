@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:16:52Z",
+ "updated": "2026-12-03T20:26:13Z",
  "count": 286,
  "events": [
   {
@@ -826,6 +826,11 @@
    "organizer": "GEiE Gironí",
    "links": [
     {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-202611211205-territpromociopreviespc.pdf",
+     "type": "horari"
+    },
+    {
      "text": "Atletes inscrits",
      "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261205-territpromociopreviespcgirona.pdf",
      "type": "inscrits"
@@ -837,7 +842,7 @@
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-03 16:16:17"
+   "modified": "2026-12-03 19:16:58"
   },
   {
    "id": 87368,

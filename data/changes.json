@@ -1,5 +1,19 @@
 [
  {
+  "at": "2026-12-03T20:26:13Z",
+  "type": "horari",
+  "id": 87366,
+  "title": "Jornades Prèvies Campionat per Delegacions Territorials de Girona, Lleida i Tarragona Pista Coberta Categories Promoció",
+  "start": "2026-12-05",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-202611211205-territpromociopreviespc.pdf"
+ },
+ {
   "at": "2026-12-03T18:16:52Z",
   "type": "lloc",
   "id": 89782,
