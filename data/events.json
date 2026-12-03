@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:48:41Z",
+ "updated": "2026-12-03T18:16:52Z",
  "count": 286,
  "events": [
   {
@@ -705,9 +705,15 @@
    "venue": "Vic (Estadi Municipal Josep Maria Pallàs)",
    "address": "Antoni Vilà, s/n - Vic",
    "organizer": "CA Vic",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-12-02 12:08:53"
+   "links": [
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70825",
+     "type": "directe"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-03 18:07:08"
   },
   {
    "id": 87362,
@@ -2639,12 +2645,12 @@
     "sub23"
    ],
    "championship": true,
-   "venue": "a designar",
+   "venue": "Ourense",
    "address": "",
    "organizer": "Real Federación Española de Atletismo",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-05 11:44:16"
+   "modified": "2026-12-03 18:48:09"
   },
   {
    "id": 89501,
@@ -5636,12 +5642,12 @@
     "sub23"
    ],
    "championship": true,
-   "venue": "a designar",
+   "venue": "Albacete",
    "address": "",
    "organizer": "Real Federación Española de Atletismo",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-20 12:29:18"
+   "modified": "2026-12-03 18:57:11"
   },
   {
    "id": 89778,

@@ -1,5 +1,49 @@
 [
  {
+  "at": "2026-12-03T18:16:52Z",
+  "type": "lloc",
+  "id": 89782,
+  "title": "Campionat d’Espanya Sub23",
+  "start": "2027-07-10",
+  "cats": [
+   "sub23"
+  ],
+  "modalitats": [
+   "Aire Lliure"
+  ],
+  "detail": "Albacete",
+  "url": "https://fcatletisme.cat/event/campionat-despanya-sub23-8/"
+ },
+ {
+  "at": "2026-12-03T18:16:52Z",
+  "type": "lloc",
+  "id": 87410,
+  "title": "Campionat d’Espanya Sub23 ST",
+  "start": "2027-02-06",
+  "cats": [
+   "sub23"
+  ],
+  "modalitats": [
+   "Pista Coberta"
+  ],
+  "detail": "Ourense",
+  "url": "https://fcatletisme.cat/event/campionat-despanya-sub23-st/"
+ },
+ {
+  "at": "2026-12-03T18:16:52Z",
+  "type": "horari",
+  "id": 89454,
+  "title": "Control d’Hivern",
+  "start": "2026-12-05",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70825"
+ },
+ {
   "at": "2026-12-03T15:48:41Z",
   "type": "horari",
   "id": 87366,
