@@ -1,5 +1,18 @@
 [
  {
+  "at": "2026-12-03T10:00:35Z",
+  "type": "nova",
+  "id": 90304,
+  "title": "15a Cap d’Any Race Sabadell 2026 (5 i 10 Km)",
+  "start": "2026-12-31",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Sabadell",
+  "url": "https://fcatletisme.cat/event/15a-cap-dany-race-sabadell-2026-5-i-10-km/"
+ },
+ {
   "at": "2026-12-02T20:20:20Z",
   "type": "lloc",
   "id": 89491,

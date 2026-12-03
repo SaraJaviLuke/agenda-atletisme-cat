@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T06:43:29Z",
- "count": 285,
+ "updated": "2026-12-03T10:00:35Z",
+ "count": 286,
  "events": [
   {
    "id": 87349,
@@ -1551,6 +1551,25 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-11-05 16:57:41"
+  },
+  {
+   "id": 90304,
+   "title": "15a Cap d’Any Race Sabadell 2026 (5 i 10 Km)",
+   "url": "https://fcatletisme.cat/event/15a-cap-dany-race-sabadell-2026-5-i-10-km/",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": null,
+   "modalitats": [
+    "Ruta"
+   ],
+   "cats": [],
+   "championship": false,
+   "venue": "Sabadell",
+   "address": "",
+   "organizer": "Club Esportiu Werun Team Vallès",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-03 09:33:21"
   },
   {
    "id": 83074,
