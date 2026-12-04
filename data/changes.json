@@ -1,5 +1,88 @@
 [
  {
+  "at": "2026-12-04T09:34:08Z",
+  "type": "nova",
+  "id": 90360,
+  "title": "Campionat d’Espanya de Marxa d’Hivern de Promoció",
+  "start": "2027-12-12",
+  "cats": [],
+  "modalitats": [
+   "Marxa"
+  ],
+  "detail": "Guadix (Granada)",
+  "url": "https://fcatletisme.cat/event/campionat-despanya-de-marxa-dhivern-de-promocio-10/"
+ },
+ {
+  "at": "2026-12-04T09:34:08Z",
+  "type": "nova",
+  "id": 90362,
+  "title": "Campionat d’Espanya de 10 Km Marxa en ruta Màster",
+  "start": "2027-12-12",
+  "cats": [],
+  "modalitats": [
+   "Marxa",
+   "Màster"
+  ],
+  "detail": "Guadix (Granada)",
+  "url": "https://fcatletisme.cat/event/campionat-despanya-de-10-km-marxa-en-ruta-master-5/"
+ },
+ {
+  "at": "2026-12-04T09:34:08Z",
+  "type": "horari",
+  "id": 87369,
+  "title": "1a Jornada Trofeu Natàlia Amiel ST",
+  "start": "2026-12-06",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70829"
+ },
+ {
+  "at": "2026-12-04T09:34:08Z",
+  "type": "horari",
+  "id": 87363,
+  "title": "Control de Proves Combinades Sub 14 ST",
+  "start": "2026-12-05",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70973"
+ },
+ {
+  "at": "2026-12-04T09:34:08Z",
+  "type": "horari",
+  "id": 87364,
+  "title": "Control de Promoció FCA Sub 8-14 ST",
+  "start": "2026-12-05",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70752"
+ },
+ {
+  "at": "2026-12-04T09:34:08Z",
+  "type": "horari",
+  "id": 87362,
+  "title": "Control de Promoció FCA Sub 10-12 ST",
+  "start": "2026-12-05",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70751"
+ },
+ {
   "at": "2026-12-03T20:26:13Z",
   "type": "horari",
   "id": 87366,

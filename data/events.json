@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T07:47:46Z",
- "count": 286,
+ "updated": "2026-12-04T09:34:08Z",
+ "count": 288,
  "events": [
   {
    "id": 87349,
@@ -741,10 +741,15 @@
      "text": "Atletes inscrits",
      "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261205-controlsfcasub1012pcinscrits.pdf",
      "type": "inscrits"
+    },
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70751",
+     "type": "directe"
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-02 11:58:18"
+   "modified": "2026-12-04 09:41:44"
   },
   {
    "id": 87364,
@@ -772,10 +777,15 @@
      "text": "Atletes inscrits",
      "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261205-controlsfcasub814pcinscrits.pdf",
      "type": "inscrits"
+    },
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70752",
+     "type": "directe"
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-02 12:03:53"
+   "modified": "2026-12-04 09:39:46"
   },
   {
    "id": 87363,
@@ -803,10 +813,15 @@
      "text": "Atletes inscrits",
      "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261205-controlcombinadessub14pcinscrits.pdf",
      "type": "inscrits"
+    },
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70973",
+     "type": "directe"
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-03 22:24:26"
+   "modified": "2026-12-04 09:40:47"
   },
   {
    "id": 87366,
@@ -885,9 +900,15 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Joventut Atlètica Sabadell",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-18 12:00:09"
+   "links": [
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70829",
+     "type": "directe"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-04 09:12:56"
   },
   {
    "id": 87367,
@@ -1161,8 +1182,8 @@
    "end": "2026-12-13",
    "time": null,
    "modalitats": [
-    "Màster",
-    "Ruta"
+    "Marxa",
+    "Màster"
    ],
    "cats": [],
    "championship": true,
@@ -1171,7 +1192,7 @@
    "organizer": "Real Federación Española de Atletismo",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-10 13:51:09"
+   "modified": "2026-12-04 09:44:14"
   },
   {
    "id": 80237,
@@ -6121,6 +6142,45 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-11-20 12:43:09"
+  },
+  {
+   "id": 90362,
+   "title": "Campionat d’Espanya de 10 Km Marxa en ruta Màster",
+   "url": "https://fcatletisme.cat/event/campionat-despanya-de-10-km-marxa-en-ruta-master-5/",
+   "start": "2027-12-12",
+   "end": "2027-12-12",
+   "time": null,
+   "modalitats": [
+    "Marxa",
+    "Màster"
+   ],
+   "cats": [],
+   "championship": true,
+   "venue": "Guadix (Granada)",
+   "address": "",
+   "organizer": "Real Federación Española de Atletismo",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-04 09:44:46"
+  },
+  {
+   "id": 90360,
+   "title": "Campionat d’Espanya de Marxa d’Hivern de Promoció",
+   "url": "https://fcatletisme.cat/event/campionat-despanya-de-marxa-dhivern-de-promocio-10/",
+   "start": "2027-12-12",
+   "end": "2027-12-12",
+   "time": null,
+   "modalitats": [
+    "Marxa"
+   ],
+   "cats": [],
+   "championship": true,
+   "venue": "Guadix (Granada)",
+   "address": "",
+   "organizer": "Real Federación Española de Atletismo",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-04 09:43:45"
   }
  ]
 }
