@@ -1,5 +1,51 @@
 [
  {
+  "at": "2026-12-07T11:25:23Z",
+  "type": "nova",
+  "id": 90407,
+  "title": "Control de Promoció Sant Celoni 2027",
+  "start": "2027-04-04",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Sant Celoni (Estadi Municipal)",
+  "url": "https://fcatletisme.cat/event/control-de-promocio-sant-celoni-2027-2/"
+ },
+ {
+  "at": "2026-12-07T11:25:23Z",
+  "type": "nova",
+  "id": 90405,
+  "title": "Control de Promoció Sant Celoni 2027",
+  "start": "2027-02-14",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Sant Celoni (Estadi Municipal)",
+  "url": "https://fcatletisme.cat/event/control-de-promocio-sant-celoni-2027/"
+ },
+ {
+  "at": "2026-12-07T11:25:23Z",
+  "type": "nova",
+  "id": 90401,
+  "title": "2n Trofeu Nadal + Control de Proves Combinades sub16-18-20 F",
+  "start": "2026-12-19",
+  "cats": [
+   "sub16",
+   "sub18",
+   "sub20"
+  ],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Lleida (Estadi Municipal Les Basses)",
+  "url": "https://fcatletisme.cat/event/2n-trofeu-nadal-control-de-proves-combinades-sub16-18-20-f/"
+ },
+ {
   "at": "2026-12-04T09:34:08Z",
   "type": "nova",
   "id": 90360,

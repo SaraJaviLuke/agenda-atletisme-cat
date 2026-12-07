@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T09:44:25Z",
- "count": 277,
+ "updated": "2026-12-07T11:25:23Z",
+ "count": 280,
  "events": [
   {
    "id": 87549,
@@ -901,7 +901,7 @@
     }
    ],
    "hasHorari": false,
-   "modified": "2026-11-19 09:36:39"
+   "modified": "2026-12-07 11:45:21"
   },
   {
    "id": 86656,
@@ -1065,6 +1065,30 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-11-26 09:38:52"
+  },
+  {
+   "id": 90401,
+   "title": "2n Trofeu Nadal + Control de Proves Combinades sub16-18-20 F",
+   "url": "https://fcatletisme.cat/event/2n-trofeu-nadal-control-de-proves-combinades-sub16-18-20-f/",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "time": null,
+   "modalitats": [
+    "Aire Lliure",
+    "Promoció"
+   ],
+   "cats": [
+    "sub16",
+    "sub18",
+    "sub20"
+   ],
+   "championship": false,
+   "venue": "Lleida (Estadi Municipal Les Basses)",
+   "address": "Parc Alcalde Pons",
+   "organizer": "Lleida UA",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-07 11:10:19"
   },
   {
    "id": 87556,
@@ -2742,6 +2766,26 @@
    "modified": "2026-11-05 11:44:21"
   },
   {
+   "id": 90405,
+   "title": "Control de Promoció Sant Celoni 2027",
+   "url": "https://fcatletisme.cat/event/control-de-promocio-sant-celoni-2027/",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "time": null,
+   "modalitats": [
+    "Aire Lliure",
+    "Promoció"
+   ],
+   "cats": [],
+   "championship": false,
+   "venue": "Sant Celoni (Estadi Municipal)",
+   "address": "Carretera de Campins Km. 1, 08470",
+   "organizer": "CA Sant Celoni",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-07 11:37:38"
+  },
+  {
    "id": 87422,
    "title": "Control Sub18-20 (7a Jornada)",
    "url": "https://fcatletisme.cat/event/control-sub18-20-7a-jornada/",
@@ -3700,6 +3744,26 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-11-17 17:25:08"
+  },
+  {
+   "id": 90407,
+   "title": "Control de Promoció Sant Celoni 2027",
+   "url": "https://fcatletisme.cat/event/control-de-promocio-sant-celoni-2027-2/",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "time": null,
+   "modalitats": [
+    "Aire Lliure",
+    "Promoció"
+   ],
+   "cats": [],
+   "championship": false,
+   "venue": "Sant Celoni (Estadi Municipal)",
+   "address": "Carretera de Campins Km. 1, 08470",
+   "organizer": "CA Sant Celoni",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-07 11:41:53"
   },
   {
    "id": 89539,
