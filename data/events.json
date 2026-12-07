@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T19:47:06Z",
- "count": 280,
+ "updated": "2026-12-07T21:17:25Z",
+ "count": 279,
  "events": [
   {
    "id": 87549,
@@ -605,7 +605,7 @@
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-03 19:16:58"
+   "modified": "2026-12-07 21:39:15"
   },
   {
    "id": 87368,
@@ -676,25 +676,6 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-12-06 12:33:29"
-  },
-  {
-   "id": 83627,
-   "title": "Maratón Valencia Trinidad Alfonso Zurich",
-   "url": "https://fcatletisme.cat/event/maraton-valencia-trinidad-alfonso-zurich/",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": null,
-   "modalitats": [
-    "Ruta"
-   ],
-   "cats": [],
-   "championship": false,
-   "venue": "Valencia",
-   "address": "",
-   "organizer": null,
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-09-14 14:50:01"
   },
   {
    "id": 87553,
