@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T11:57:23Z",
- "count": 279,
+ "updated": "2026-12-09T14:05:14Z",
+ "count": 280,
  "events": [
   {
    "id": 87549,
@@ -2680,25 +2680,6 @@
    "modified": "2026-11-13 10:07:28"
   },
   {
-   "id": 87424,
-   "title": "Bagà Fast Trail (CCP)",
-   "url": "https://fcatletisme.cat/event/baga-fast-trail-ccp-2/",
-   "start": "2027-02-14",
-   "end": "2027-02-14",
-   "time": null,
-   "modalitats": [
-    "Trail-Muntanya"
-   ],
-   "cats": [],
-   "championship": false,
-   "venue": "Bagà",
-   "address": "",
-   "organizer": null,
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-05 11:44:23"
-  },
-  {
    "id": 87420,
    "title": "Campionat d’Espanya de Marxa Absolut-S23 i Màster (Mitja Marató) i S20-S18-S16",
    "url": "https://fcatletisme.cat/event/campionat-despanya-de-marxa-absolut-s23-i-master-mitja-marato-i-s20-s18-s16/",
@@ -2809,6 +2790,25 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-11-05 11:44:23"
+  },
+  {
+   "id": 87424,
+   "title": "Bagà Fast Trail (CCP)",
+   "url": "https://fcatletisme.cat/event/baga-fast-trail-ccp-2/",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "time": null,
+   "modalitats": [
+    "Trail-Muntanya"
+   ],
+   "cats": [],
+   "championship": false,
+   "venue": "Bagà",
+   "address": "",
+   "organizer": null,
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-09 13:31:36"
   },
   {
    "id": 89520,
@@ -3745,6 +3745,25 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-12-07 11:41:53"
+  },
+  {
+   "id": 90472,
+   "title": "Lloretrail (TRS) (CMT)",
+   "url": "https://fcatletisme.cat/event/lloretrail-trs-cmt/",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "time": null,
+   "modalitats": [
+    "Trail-Muntanya"
+   ],
+   "cats": [],
+   "championship": false,
+   "venue": "Lloret de Mar",
+   "address": "",
+   "organizer": "CA La Sansi",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-09 13:41:23"
   },
   {
    "id": 89539,

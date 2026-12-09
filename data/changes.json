@@ -1,5 +1,31 @@
 [
  {
+  "at": "2026-12-09T14:05:14Z",
+  "type": "nova",
+  "id": 90472,
+  "title": "Lloretrail (TRS) (CMT)",
+  "start": "2027-04-04",
+  "cats": [],
+  "modalitats": [
+   "Trail-Muntanya"
+  ],
+  "detail": "Lloret de Mar",
+  "url": "https://fcatletisme.cat/event/lloretrail-trs-cmt/"
+ },
+ {
+  "at": "2026-12-09T14:05:14Z",
+  "type": "data",
+  "id": 87424,
+  "title": "Bagà Fast Trail (CCP)",
+  "start": "2027-02-20",
+  "cats": [],
+  "modalitats": [
+   "Trail-Muntanya"
+  ],
+  "detail": "2027-02-14 → 2027-02-20",
+  "url": "https://fcatletisme.cat/event/baga-fast-trail-ccp-2/"
+ },
+ {
   "at": "2026-12-07T11:25:23Z",
   "type": "nova",
   "id": 90407,
