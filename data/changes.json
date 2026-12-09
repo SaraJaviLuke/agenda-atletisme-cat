@@ -1,5 +1,114 @@
 [
  {
+  "at": "2026-12-09T17:49:47Z",
+  "type": "inscrits",
+  "id": 87375,
+  "title": "Control Sub 16-18 ST (2a Jornada)",
+  "start": "2026-12-13",
+  "cats": [
+   "sub16",
+   "sub18"
+  ],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261213-controlssub1618pcinscrits.pdf"
+ },
+ {
+  "at": "2026-12-09T17:49:47Z",
+  "type": "horari",
+  "id": 87375,
+  "title": "Control Sub 16-18 ST (2a Jornada)",
+  "start": "2026-12-13",
+  "cats": [
+   "sub16",
+   "sub18"
+  ],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Horari modifcat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-controlssub1618pc.pdf"
+ },
+ {
+  "at": "2026-12-09T17:49:47Z",
+  "type": "inscrits",
+  "id": 87376,
+  "title": "Control Absolut-Sub20 ST (1a Jornada)",
+  "start": "2026-12-13",
+  "cats": [
+   "sub20",
+   "absolut"
+  ],
+  "modalitats": [
+   "Pista Coberta"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261213-controlsabsolutsub20pcinscrits.pdf"
+ },
+ {
+  "at": "2026-12-09T17:49:47Z",
+  "type": "inscrits",
+  "id": 87372,
+  "title": "Copa Femenina i Masculina de Promoció ST",
+  "start": "2026-12-12",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261212-copafemmascpromociopcinscrits.pdf"
+ },
+ {
+  "at": "2026-12-09T17:49:47Z",
+  "type": "inscrits",
+  "id": 87373,
+  "title": "Control de Proves Combinades Sub 16-18 ST",
+  "start": "2026-12-12",
+  "cats": [
+   "sub16",
+   "sub18"
+  ],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Atletes admesos",
+  "url": "https://fcatletisme.cat/event/copa-femenina-i-masculina-de-promocio-st-2/"
+ },
+ {
+  "at": "2026-12-09T17:49:47Z",
+  "type": "inscrits",
+  "id": 87371,
+  "title": "Campionats per Delegacions Territorials de Promoció ST",
+  "start": "2026-12-12",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261212-territpromociofinalpcinscrits.pdf"
+ },
+ {
+  "at": "2026-12-09T17:49:47Z",
+  "type": "horari",
+  "id": 87371,
+  "title": "Campionats per Delegacions Territorials de Promoció ST",
+  "start": "2026-12-12",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261212-territpromociofinalpc.pdf"
+ },
+ {
   "at": "2026-12-09T14:05:14Z",
   "type": "nova",
   "id": 90472,

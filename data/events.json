@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:58:54Z",
+ "updated": "2026-12-09T17:49:47Z",
  "count": 280,
  "events": [
   {
@@ -735,9 +735,20 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-10 13:38:56"
+   "links": [
+    {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261212-territpromociofinalpc.pdf",
+     "type": "horari"
+    },
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261212-territpromociofinalpcinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-09 17:57:17"
   },
   {
    "id": 87373,
@@ -758,9 +769,15 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
+   "links": [
+    {
+     "text": "Atletes admesos",
+     "url": "https://fcatletisme.cat/event/copa-femenina-i-masculina-de-promocio-st-2/",
+     "type": "inscrits"
+    }
+   ],
    "hasHorari": false,
-   "modified": "2026-11-20 08:58:34"
+   "modified": "2026-12-09 18:02:29"
   },
   {
    "id": 87370,
@@ -797,9 +814,15 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
+   "links": [
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261212-copafemmascpromociopcinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
    "hasHorari": false,
-   "modified": "2026-11-17 09:29:36"
+   "modified": "2026-12-09 18:00:18"
   },
   {
    "id": 89043,
@@ -980,9 +1003,15 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
+   "links": [
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261213-controlsabsolutsub20pcinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
    "hasHorari": false,
-   "modified": "2026-11-17 16:17:11"
+   "modified": "2026-12-09 18:30:51"
   },
   {
    "id": 87375,
@@ -1003,9 +1032,20 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-13 12:31:27"
+   "links": [
+    {
+     "text": "Horari modifcat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-controlssub1618pc.pdf",
+     "type": "horari"
+    },
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261213-controlssub1618pcinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-09 17:50:52"
   },
   {
    "id": 87557,
@@ -1308,7 +1348,7 @@
    "organizer": "Federació Catalana d’Atletisme",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-13 12:31:36"
+   "modified": "2026-12-09 17:50:06"
   },
   {
    "id": 83089,
