@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:49:47Z",
+ "updated": "2026-12-09T19:27:42Z",
  "count": 280,
  "events": [
   {
@@ -772,12 +772,12 @@
    "links": [
     {
      "text": "Atletes admesos",
-     "url": "https://fcatletisme.cat/event/copa-femenina-i-masculina-de-promocio-st-2/",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-2026121213-controlcombinadessub1618pcadmesos.pdf",
      "type": "inscrits"
     }
    ],
    "hasHorari": false,
-   "modified": "2026-12-09 18:02:29"
+   "modified": "2026-12-09 18:52:36"
   },
   {
    "id": 87370,
@@ -1034,7 +1034,7 @@
    "organizer": "Federació Catalana d’Atletisme",
    "links": [
     {
-     "text": "Horari modifcat",
+     "text": "Horari modificat",
      "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-controlssub1618pc.pdf",
      "type": "horari"
     },
@@ -1045,7 +1045,7 @@
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-09 17:50:52"
+   "modified": "2026-12-09 18:53:19"
   },
   {
    "id": 87557,
