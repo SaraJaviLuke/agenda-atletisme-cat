@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:59:39Z",
+ "updated": "2026-12-10T12:52:20Z",
  "count": 281,
  "events": [
   {
@@ -715,9 +715,15 @@
    "venue": "Cornellà de Llobregat (Estadi Municipal Pilar Pons)",
    "address": "Carrer del Rugby, s/n - Cornellà de Llobregat",
    "organizer": "Cornellà At.",
-   "links": [],
+   "links": [
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261212-controlsllancamentsinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
    "hasHorari": false,
-   "modified": "2026-12-02 11:05:38"
+   "modified": "2026-12-10 12:01:22"
   },
   {
    "id": 87371,
@@ -944,7 +950,7 @@
    "organizer": "Real Federación Española de Atletismo",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-12-04 09:44:14"
+   "modified": "2026-12-10 13:36:59"
   },
   {
    "id": 80237,
@@ -964,7 +970,7 @@
    "organizer": "Real Federación Española de Atletismo",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-10 13:57:13"
+   "modified": "2026-12-10 13:37:18"
   },
   {
    "id": 83631,
@@ -2454,6 +2460,51 @@
    "modified": "2026-11-05 11:44:15"
   },
   {
+   "id": 87409,
+   "title": "12è Míting Internacional de Catalunya ST",
+   "url": "https://fcatletisme.cat/event/12e-miting-internacional-de-catalunya-st/",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "time": null,
+   "modalitats": [
+    "Pista Coberta"
+   ],
+   "cats": [],
+   "championship": false,
+   "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
+   "address": "Camí de Can Quadres, 190 - Sabadell",
+   "organizer": "Federació Catalana d’Atletisme",
+   "links": [
+    {
+     "text": "Reglament",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270206-mitingpcreglament.pdf",
+     "type": "reglament"
+    },
+    {
+     "text": "Reglamento",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270206-mitingpcreglamento.pdf",
+     "type": "reglament"
+    },
+    {
+     "text": "Regulations",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270206-mitingpcregulations.pdf",
+     "type": "reglament"
+    },
+    {
+     "text": "Information of interest",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270206-mitingpcinformationofinterest.pdf",
+     "type": "reglament"
+    },
+    {
+     "text": "Hotel information",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270206-mitingpchotelinformation.pdf",
+     "type": "reglament"
+    }
+   ],
+   "hasHorari": false,
+   "modified": "2026-12-10 13:28:35"
+  },
+  {
    "id": 89495,
    "title": "3a Jornada Llançaments Llargs d’Hivern Sub14-16",
    "url": "https://fcatletisme.cat/event/3a-jornada-llancaments-llargs-dhivern-sub14-16/",
@@ -2515,25 +2566,6 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-11-17 17:13:59"
-  },
-  {
-   "id": 87409,
-   "title": "Míting Internacional de Catalunya ST",
-   "url": "https://fcatletisme.cat/event/miting-internacional-de-catalunya-st/",
-   "start": "2027-02-06",
-   "end": "2027-02-06",
-   "time": null,
-   "modalitats": [
-    "Pista Coberta"
-   ],
-   "cats": [],
-   "championship": false,
-   "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
-   "address": "Camí de Can Quadres, 190 - Sabadell",
-   "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-05 11:44:16"
   },
   {
    "id": 86667,
