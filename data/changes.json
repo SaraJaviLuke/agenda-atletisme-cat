@@ -1,5 +1,19 @@
 [
  {
+  "at": "2026-12-10T08:28:03Z",
+  "type": "nova",
+  "id": 90531,
+  "title": "Control Màster ST",
+  "start": "2027-01-03",
+  "cats": [],
+  "modalitats": [
+   "Màster",
+   "Pista Coberta"
+  ],
+  "detail": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
+  "url": "https://fcatletisme.cat/event/control-master-st-2/"
+ },
+ {
   "at": "2026-12-09T19:27:42Z",
   "type": "inscrits",
   "id": 87373,

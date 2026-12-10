@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T06:02:38Z",
- "count": 280,
+ "updated": "2026-12-10T08:28:03Z",
+ "count": 281,
  "events": [
   {
    "id": 87549,
@@ -1464,7 +1464,7 @@
    "organizer": "Federació Catalana d’Atletisme",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-10 13:51:14"
+   "modified": "2026-12-10 09:01:27"
   },
   {
    "id": 87384,
@@ -1487,6 +1487,26 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-11-05 11:44:05"
+  },
+  {
+   "id": 90531,
+   "title": "Control Màster ST",
+   "url": "https://fcatletisme.cat/event/control-master-st-2/",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "time": null,
+   "modalitats": [
+    "Màster",
+    "Pista Coberta"
+   ],
+   "cats": [],
+   "championship": false,
+   "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
+   "address": "Camí de Can Quadres, 190 - Sabadell",
+   "organizer": "Federació Catalana d’Atletisme",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-10 08:59:47"
   },
   {
    "id": 87558,
