@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:00:01Z",
+ "updated": "2026-12-11T16:51:35Z",
  "count": 281,
  "events": [
   {
@@ -1034,10 +1034,15 @@
      "text": "Atletes inscrits",
      "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261213-controlsabsolutsub20pcinscrits.pdf",
      "type": "inscrits"
+    },
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70801",
+     "type": "directe"
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-10 10:23:15"
+   "modified": "2026-12-11 17:10:49"
   },
   {
    "id": 87375,

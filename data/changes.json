@@ -1,5 +1,21 @@
 [
  {
+  "at": "2026-12-11T16:51:35Z",
+  "type": "horari",
+  "id": 87376,
+  "title": "Control Absolut-Sub20 ST (1a Jornada)",
+  "start": "2026-12-13",
+  "cats": [
+   "sub20",
+   "absolut"
+  ],
+  "modalitats": [
+   "Pista Coberta"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70801"
+ },
+ {
   "at": "2026-12-11T12:44:32Z",
   "type": "horari",
   "id": 87375,
