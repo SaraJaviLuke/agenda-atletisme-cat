@@ -1,5 +1,67 @@
 [
  {
+  "at": "2026-12-11T12:44:32Z",
+  "type": "horari",
+  "id": 87375,
+  "title": "Control Sub 16-18 ST (2a Jornada)",
+  "start": "2026-12-13",
+  "cats": [
+   "sub16",
+   "sub18"
+  ],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70763"
+ },
+ {
+  "at": "2026-12-11T12:44:32Z",
+  "type": "horari",
+  "id": 87372,
+  "title": "Copa Femenina i Masculina de Promoció ST",
+  "start": "2026-12-12",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT71022"
+ },
+ {
+  "at": "2026-12-11T12:44:32Z",
+  "type": "horari",
+  "id": 87373,
+  "title": "Control de Proves Combinades Sub 16-18 ST",
+  "start": "2026-12-12",
+  "cats": [
+   "sub16",
+   "sub18"
+  ],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70839"
+ },
+ {
+  "at": "2026-12-11T12:44:32Z",
+  "type": "horari",
+  "id": 87371,
+  "title": "Campionats per Delegacions Territorials de Promoció ST",
+  "start": "2026-12-12",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70675"
+ },
+ {
   "at": "2026-12-10T12:52:20Z",
   "type": "document",
   "id": 87409,
