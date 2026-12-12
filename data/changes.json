@@ -1,5 +1,18 @@
 [
  {
+  "at": "2026-12-12T08:56:10Z",
+  "type": "data",
+  "id": 87463,
+  "title": "27è Miting Internacional d’Atletisme Adaptat de L’Hospitalet – GP Sauleda",
+  "start": "2027-05-08",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure"
+  ],
+  "detail": "2027-04-24 → 2027-05-08",
+  "url": "https://fcatletisme.cat/event/27e-miting-internacional-datletisme-adaptat-de-lhospitalet-gp-sauleda/"
+ },
+ {
   "at": "2026-12-11T16:51:35Z",
   "type": "horari",
   "id": 87376,

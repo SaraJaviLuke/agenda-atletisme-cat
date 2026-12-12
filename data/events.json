@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:44:25Z",
+ "updated": "2026-12-12T08:56:10Z",
  "count": 280,
  "events": [
   {
@@ -4056,25 +4056,6 @@
    "modified": "2026-11-17 17:29:55"
   },
   {
-   "id": 87463,
-   "title": "27è Miting Internacional d’Atletisme Adaptat de L’Hospitalet – GP Sauleda",
-   "url": "https://fcatletisme.cat/event/27e-miting-internacional-datletisme-adaptat-de-lhospitalet-gp-sauleda/",
-   "start": "2027-04-24",
-   "end": "2027-04-24",
-   "time": null,
-   "modalitats": [
-    "Aire Lliure"
-   ],
-   "cats": [],
-   "championship": false,
-   "venue": "L’Hospitalet de Llobregat (Complex Esportiu L’Hospitalet Nord)",
-   "address": "Complex Esportiu L'Hospitalet Nord Eucagest",
-   "organizer": "L’Hospitalet Atletisme",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-05 11:44:46"
-  },
-  {
    "id": 89543,
    "title": "Campionat d’Espanya de Clubs Divisió d’Honor (1a Jornada)",
    "url": "https://fcatletisme.cat/event/campionat-despanya-de-clubs-divisio-dhonor-1a-jornada-9/",
@@ -4294,6 +4275,25 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-11-05 11:44:48"
+  },
+  {
+   "id": 87463,
+   "title": "27è Miting Internacional d’Atletisme Adaptat de L’Hospitalet – GP Sauleda",
+   "url": "https://fcatletisme.cat/event/27e-miting-internacional-datletisme-adaptat-de-lhospitalet-gp-sauleda/",
+   "start": "2027-05-08",
+   "end": "2027-05-08",
+   "time": null,
+   "modalitats": [
+    "Aire Lliure"
+   ],
+   "cats": [],
+   "championship": false,
+   "venue": "L’Hospitalet de Llobregat (Complex Esportiu L’Hospitalet Nord)",
+   "address": "Complex Esportiu L'Hospitalet Nord Eucagest",
+   "organizer": "L’Hospitalet Atletisme",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-12 09:00:40"
   },
   {
    "id": 89562,
