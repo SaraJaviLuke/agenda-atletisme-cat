@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T19:42:13Z",
- "count": 280,
+ "updated": "2026-12-12T23:18:43Z",
+ "count": 281,
  "events": [
   {
    "id": 87550,
@@ -738,7 +738,7 @@
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-11 12:43:53"
+   "modified": "2026-12-12 22:03:00"
   },
   {
    "id": 87373,
@@ -791,7 +791,7 @@
    "organizer": "Unió Colomenca At.",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-12-01 09:38:17"
+   "modified": "2026-12-12 21:59:34"
   },
   {
    "id": 87372,
@@ -822,7 +822,7 @@
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-11 12:45:11"
+   "modified": "2026-12-12 22:05:24"
   },
   {
    "id": 89043,
@@ -1364,6 +1364,26 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-12-09 17:50:06"
+  },
+  {
+   "id": 90694,
+   "title": "Control intern Dinami-k Vilanova",
+   "url": "https://fcatletisme.cat/event/control-intern-dinami-k-vilanova-4/",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "time": null,
+   "modalitats": [
+    "Aire Lliure",
+    "Promoció"
+   ],
+   "cats": [],
+   "championship": false,
+   "venue": "Vilanova i la Geltrú (Pistes Municipals Carme Sugrañes Blay)",
+   "address": "Ronda Ibèrica, 58, 08800",
+   "organizer": "Dinami-k CA Vilanova",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-12 22:07:36"
   },
   {
    "id": 83089,
