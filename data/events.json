@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T11:16:17Z",
- "count": 269,
+ "updated": "2026-12-14T15:16:25Z",
+ "count": 270,
  "events": [
   {
    "id": 87551,
@@ -610,7 +610,7 @@
    "organizer": "EA (European Athletics)",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-09-14 14:50:01"
+   "modified": "2026-12-14 13:15:51"
   },
   {
    "id": 87376,
@@ -688,6 +688,26 @@
    ],
    "hasHorari": true,
    "modified": "2026-12-13 16:10:04"
+  },
+  {
+   "id": 90774,
+   "title": "Control intern de Perxa",
+   "url": "https://fcatletisme.cat/event/control-intern-de-perxa/",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "time": null,
+   "modalitats": [
+    "Aire Lliure",
+    "Promoció"
+   ],
+   "cats": [],
+   "championship": false,
+   "venue": "Lleida (Estadi Municipal Les Basses)",
+   "address": "Parc Alcalde Pons",
+   "organizer": "Lleida UA",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-14 13:04:24"
   },
   {
    "id": 87557,
