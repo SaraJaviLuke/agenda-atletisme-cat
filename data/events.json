@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:55:38Z",
+ "updated": "2026-12-15T14:02:20Z",
  "count": 269,
  "events": [
   {
@@ -963,9 +963,15 @@
    "venue": "Tortosa",
    "address": "",
    "organizer": "CA Terres de l’Ebre",
-   "links": [],
+   "links": [
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261220-catcrosinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
    "hasHorari": false,
-   "modified": "2026-11-23 11:08:51"
+   "modified": "2026-12-15 13:19:37"
   },
   {
    "id": 87381,
@@ -2089,8 +2095,8 @@
   },
   {
    "id": 87408,
-   "title": "Control Absolut ST",
-   "url": "https://fcatletisme.cat/event/control-absolut-st-2/",
+   "title": "Control Absolut-Sub20 ST (8a Jornada)",
+   "url": "https://fcatletisme.cat/event/control-absolut-sub20-st-8a-jornada/",
    "start": "2027-02-05",
    "end": "2027-02-05",
    "time": null,
@@ -2098,6 +2104,7 @@
     "Pista Coberta"
    ],
    "cats": [
+    "sub20",
     "absolut"
    ],
    "championship": false,
@@ -2106,7 +2113,7 @@
    "organizer": "Federació Catalana d’Atletisme",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-05 11:44:15"
+   "modified": "2026-12-15 13:18:46"
   },
   {
    "id": 87409,
@@ -2831,8 +2838,8 @@
   },
   {
    "id": 87423,
-   "title": "Control Absolut-Sub20 ST (8a Jornada)",
-   "url": "https://fcatletisme.cat/event/control-absolut-sub20-st-8a-jornada/",
+   "title": "Control Absolut-Sub20 ST (9a Jornada)",
+   "url": "https://fcatletisme.cat/event/control-absolut-sub20-st-9a-jornada/",
    "start": "2027-02-26",
    "end": "2027-02-26",
    "time": null,
@@ -2849,7 +2856,7 @@
    "organizer": "Federació Catalana d’Atletisme",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-19 11:14:38"
+   "modified": "2026-12-15 13:18:52"
   },
   {
    "id": 87436,

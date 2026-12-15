@@ -1,5 +1,25 @@
 [
  {
+  "at": "2026-12-15T14:02:20Z",
+  "type": "inscrits",
+  "id": 86659,
+  "title": "Campionat de Catalunya de Cros (totes les categories) (11è Cros ATE de Tortosa – GP Eduard Fornós)",
+  "start": "2026-12-20",
+  "cats": [
+   "sub16",
+   "sub18",
+   "sub20",
+   "sub23",
+   "absolut"
+  ],
+  "modalitats": [
+   "Cros",
+   "Màster"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261220-catcrosinscrits.pdf"
+ },
+ {
   "at": "2026-12-15T11:55:38Z",
   "type": "eliminada",
   "id": 87393,
