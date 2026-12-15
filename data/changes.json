@@ -1,5 +1,21 @@
 [
  {
+  "at": "2026-12-15T11:55:38Z",
+  "type": "eliminada",
+  "id": 87393,
+  "title": "Control Absolut-Sub20 ST",
+  "start": "2027-01-16",
+  "cats": [
+   "sub20",
+   "absolut"
+  ],
+  "modalitats": [
+   "Pista Coberta"
+  ],
+  "detail": null,
+  "url": "https://fcatletisme.cat/event/control-absolut-sub20-st/"
+ },
+ {
   "at": "2026-12-14T15:16:25Z",
   "type": "nova",
   "id": 90774,

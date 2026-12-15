@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T09:23:12Z",
- "count": 270,
+ "updated": "2026-12-15T11:55:38Z",
+ "count": 269,
  "events": [
   {
    "id": 87551,
@@ -1168,7 +1168,7 @@
    "organizer": "Federació Catalana d’Atletisme",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-05 11:44:05"
+   "modified": "2026-12-15 12:52:05"
   },
   {
    "id": 90531,
@@ -1313,7 +1313,7 @@
    "organizer": "Federació Catalana d’Atletisme",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-05 11:44:06"
+   "modified": "2026-12-15 12:52:19"
   },
   {
    "id": 87387,
@@ -1469,28 +1469,6 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-11-16 11:54:06"
-  },
-  {
-   "id": 87393,
-   "title": "Control Absolut-Sub20 ST",
-   "url": "https://fcatletisme.cat/event/control-absolut-sub20-st/",
-   "start": "2027-01-16",
-   "end": "2027-01-16",
-   "time": null,
-   "modalitats": [
-    "Pista Coberta"
-   ],
-   "cats": [
-    "sub20",
-    "absolut"
-   ],
-   "championship": false,
-   "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
-   "address": "Camí de Can Quadres, 190 - Sabadell",
-   "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-05 11:44:09"
   },
   {
    "id": 89491,
@@ -1659,7 +1637,7 @@
    "organizer": "Federació Catalana d’Atletisme",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-05 11:44:11"
+   "modified": "2026-12-15 12:55:01"
   },
   {
    "id": 87560,
@@ -1899,7 +1877,7 @@
    "organizer": "Federació Catalana d’Atletisme",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-19 11:12:26"
+   "modified": "2026-12-15 12:55:17"
   },
   {
    "id": 87404,
