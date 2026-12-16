@@ -1,5 +1,237 @@
 [
  {
+  "at": "2026-12-16T18:03:59Z",
+  "type": "lloc",
+  "id": 89509,
+  "title": "Campionat de Catalunya de Llançaments Llargs Sub16",
+  "start": "2027-02-07",
+  "cats": [
+   "sub16"
+  ],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Girona (Estadi Palau Sacosta)",
+  "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-llancaments-llargs-sub16/"
+ },
+ {
+  "at": "2026-12-16T18:03:59Z",
+  "type": "lloc",
+  "id": 89501,
+  "title": "Control de Promoció d’Hivern",
+  "start": "2027-02-06",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Girona (Estadi Palau Sacosta)",
+  "url": "https://fcatletisme.cat/event/control-de-promocio-dhivern-3/"
+ },
+ {
+  "at": "2026-12-16T18:03:59Z",
+  "type": "lloc",
+  "id": 89495,
+  "title": "3a Jornada Llançaments Llargs d’Hivern Sub14-16",
+  "start": "2027-02-06",
+  "cats": [
+   "sub16"
+  ],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Girona (Estadi Palau Sacosta)",
+  "url": "https://fcatletisme.cat/event/3a-jornada-llancaments-llargs-dhivern-sub14-16/"
+ },
+ {
+  "at": "2026-12-16T18:03:59Z",
+  "type": "lloc",
+  "id": 89499,
+  "title": "Control de Promoció d’Hivern",
+  "start": "2027-01-31",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "El Vendrell (Estadi Municipal d’Atletisme)",
+  "url": "https://fcatletisme.cat/event/control-de-promocio-dhivern-2/"
+ },
+ {
+  "at": "2026-12-16T18:03:59Z",
+  "type": "nova",
+  "id": 90841,
+  "title": "Control d’Atletisme Adaptat OPEN",
+  "start": "2027-01-31",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure"
+  ],
+  "detail": "Mataró (Estadi Municipal)",
+  "url": "https://fcatletisme.cat/event/control-datletisme-adaptat-open/"
+ },
+ {
+  "at": "2026-12-16T18:03:59Z",
+  "type": "lloc",
+  "id": 89493,
+  "title": "2a Jornada Llançaments Llargs d’Hivern Sub14-16",
+  "start": "2027-01-31",
+  "cats": [
+   "sub16"
+  ],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "El Vendrell (Estadi Municipal d’Atletisme)",
+  "url": "https://fcatletisme.cat/event/2a-jornada-llancaments-llargs-dhivern-sub14-16/"
+ },
+ {
+  "at": "2026-12-16T18:03:59Z",
+  "type": "inscrits",
+  "id": 87380,
+  "title": "Control Sub 16-18 ST (3a Jornada)",
+  "start": "2026-12-20",
+  "cats": [
+   "sub16",
+   "sub18"
+  ],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261220-controlssub1618pcinscrits.pdf"
+ },
+ {
+  "at": "2026-12-16T18:03:59Z",
+  "type": "horari",
+  "id": 87380,
+  "title": "Control Sub 16-18 ST (3a Jornada)",
+  "start": "2026-12-20",
+  "cats": [
+   "sub16",
+   "sub18"
+  ],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-controlssub1618pc.pdf"
+ },
+ {
+  "at": "2026-12-16T18:03:59Z",
+  "type": "inscrits",
+  "id": 87381,
+  "title": "Control Absolut-Sub20 ST (3a Jornada)",
+  "start": "2026-12-20",
+  "cats": [
+   "sub20",
+   "absolut"
+  ],
+  "modalitats": [
+   "Pista Coberta"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261220-controlsabsolutsub20pcinscrits.pdf"
+ },
+ {
+  "at": "2026-12-16T18:03:59Z",
+  "type": "horari",
+  "id": 87381,
+  "title": "Control Absolut-Sub20 ST (3a Jornada)",
+  "start": "2026-12-20",
+  "cats": [
+   "sub20",
+   "absolut"
+  ],
+  "modalitats": [
+   "Pista Coberta"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-controlsabsolutsub20pc.pdf"
+ },
+ {
+  "at": "2026-12-16T18:03:59Z",
+  "type": "inscrits",
+  "id": 87378,
+  "title": "Control de Proves Combinades Sub20-Sub23-Absolut ST",
+  "start": "2026-12-19",
+  "cats": [
+   "sub20",
+   "sub23",
+   "absolut"
+  ],
+  "modalitats": [
+   "Pista Coberta"
+  ],
+  "detail": "Atletes admesos",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-2026121920-controlcombinadess2023absolutpcinscrits.pdf"
+ },
+ {
+  "at": "2026-12-16T18:03:59Z",
+  "type": "inscrits",
+  "id": 87377,
+  "title": "Control de Nadal de Promoció FCA Sub 8-10-12-14 ST",
+  "start": "2026-12-19",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261219-controlnadal8101214pcinscrits.pdf"
+ },
+ {
+  "at": "2026-12-16T18:03:59Z",
+  "type": "horari",
+  "id": 87377,
+  "title": "Control de Nadal de Promoció FCA Sub 8-10-12-14 ST",
+  "start": "2026-12-19",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-2026-controlsfcasub8101214pc.pdf"
+ },
+ {
+  "at": "2026-12-16T18:03:59Z",
+  "type": "inscrits",
+  "id": 87379,
+  "title": "Control Absolut-Sub20 ST (2a Jornada)",
+  "start": "2026-12-19",
+  "cats": [
+   "sub20",
+   "absolut"
+  ],
+  "modalitats": [
+   "Pista Coberta"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261219-controlsabsolutsub20pcinscrits.pdf"
+ },
+ {
+  "at": "2026-12-16T18:03:59Z",
+  "type": "horari",
+  "id": 87379,
+  "title": "Control Absolut-Sub20 ST (2a Jornada)",
+  "start": "2026-12-19",
+  "cats": [
+   "sub20",
+   "absolut"
+  ],
+  "modalitats": [
+   "Pista Coberta"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-controlsabsolutsub20pc.pdf"
+ },
+ {
   "at": "2026-12-16T07:00:31Z",
   "type": "inscrits",
   "id": 87556,

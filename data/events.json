@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T07:00:31Z",
- "count": 269,
+ "updated": "2026-12-16T18:03:59Z",
+ "count": 270,
  "events": [
   {
    "id": 87551,
@@ -857,9 +857,20 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-12-10 10:23:21"
+   "links": [
+    {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-controlsabsolutsub20pc.pdf",
+     "type": "horari"
+    },
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261219-controlsabsolutsub20pcinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-16 16:26:51"
   },
   {
    "id": 87377,
@@ -877,9 +888,20 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-12-07 09:50:57"
+   "links": [
+    {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-2026-controlsfcasub8101214pc.pdf",
+     "type": "horari"
+    },
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261219-controlnadal8101214pcinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-16 18:28:31"
   },
   {
    "id": 87378,
@@ -900,9 +922,15 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
+   "links": [
+    {
+     "text": "Atletes admesos",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-2026121920-controlcombinadess2023absolutpcinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
    "hasHorari": false,
-   "modified": "2026-12-09 11:49:17"
+   "modified": "2026-12-16 18:25:25"
   },
   {
    "id": 88138,
@@ -1013,9 +1041,20 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-12-10 10:23:26"
+   "links": [
+    {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-controlsabsolutsub20pc.pdf",
+     "type": "horari"
+    },
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261220-controlsabsolutsub20pcinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-16 16:26:36"
   },
   {
    "id": 87380,
@@ -1036,9 +1075,20 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-12-09 17:50:06"
+   "links": [
+    {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-controlssub1618pc.pdf",
+     "type": "horari"
+    },
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261220-controlssub1618pcinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-16 18:31:01"
   },
   {
    "id": 90694,
@@ -1983,12 +2033,12 @@
     "sub16"
    ],
    "championship": false,
-   "venue": "a designar",
+   "venue": "El Vendrell (Estadi Municipal d’Atletisme)",
    "address": "",
-   "organizer": null,
+   "organizer": "CA Runners El Vendrell",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-12-11 19:15:03"
+   "modified": "2026-12-16 19:02:45"
   },
   {
    "id": 89487,
@@ -2056,6 +2106,25 @@
    "modified": "2026-11-10 13:57:25"
   },
   {
+   "id": 90841,
+   "title": "Control d’Atletisme Adaptat OPEN",
+   "url": "https://fcatletisme.cat/event/control-datletisme-adaptat-open/",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "time": null,
+   "modalitats": [
+    "Aire Lliure"
+   ],
+   "cats": [],
+   "championship": false,
+   "venue": "Mataró (Estadi Municipal)",
+   "address": "Carretera de Cirera, s/n - Mataró",
+   "organizer": "FECPC – FCECS – FCEDF",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-16 16:34:19"
+  },
+  {
    "id": 89499,
    "title": "Control de Promoció d’Hivern",
    "url": "https://fcatletisme.cat/event/control-de-promocio-dhivern-2/",
@@ -2068,12 +2137,12 @@
    ],
    "cats": [],
    "championship": false,
-   "venue": "a designar",
+   "venue": "El Vendrell (Estadi Municipal d’Atletisme)",
    "address": "",
-   "organizer": null,
+   "organizer": "CA Runners El Vendrell",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-17 17:13:41"
+   "modified": "2026-12-16 19:01:41"
   },
   {
    "id": 87407,
@@ -2202,12 +2271,12 @@
     "sub16"
    ],
    "championship": false,
-   "venue": "a designar",
-   "address": "",
-   "organizer": null,
+   "venue": "Girona (Estadi Palau Sacosta)",
+   "address": "Creu de Palau - Av. Montilivi, 149 - Girona",
+   "organizer": "GEiE Gironí",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-12-11 19:14:59"
+   "modified": "2026-12-16 19:03:19"
   },
   {
    "id": 87410,
@@ -2243,12 +2312,12 @@
    ],
    "cats": [],
    "championship": false,
-   "venue": "a designar",
-   "address": "",
-   "organizer": null,
+   "venue": "Girona (Estadi Palau Sacosta)",
+   "address": "Creu de Palau - Av. Montilivi, 149 - Girona",
+   "organizer": "GEiE Gironí",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-17 17:13:59"
+   "modified": "2026-12-16 19:02:09"
   },
   {
    "id": 86667,
@@ -2326,12 +2395,12 @@
     "sub16"
    ],
    "championship": true,
-   "venue": "a designar",
-   "address": "",
-   "organizer": null,
+   "venue": "Girona (Estadi Palau Sacosta)",
+   "address": "Creu de Palau - Av. Montilivi, 149 - Girona",
+   "organizer": "GEiE Gironí",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-12-11 19:17:40"
+   "modified": "2026-12-16 19:03:47"
   },
   {
    "id": 87411,
