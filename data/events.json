@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:02:20Z",
+ "updated": "2026-12-16T07:00:31Z",
  "count": 269,
  "events": [
   {
@@ -726,9 +726,20 @@
    "venue": "Manresa (Estadi Municipal del Congost)",
    "address": "Carretera de Sant Joan, s/n.",
    "organizer": "Avinent CA Manresa",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-12-02 11:02:40"
+   "links": [
+    {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-controlsllancaments.pdf",
+     "type": "horari"
+    },
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261219-controlsllancamentsabsolutsinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-15 16:43:58"
   },
   {
    "id": 87555,
@@ -792,9 +803,20 @@
    "venue": "Manresa (Estadi Municipal del Congost)",
    "address": "Carretera de Sant Joan, s/n.",
    "organizer": "Avinent CA Manresa",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-12-02 11:05:34"
+   "links": [
+    {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-controlsllancaments.pdf",
+     "type": "horari"
+    },
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261219-controlsllancamentssub1820inscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-15 16:43:55"
   },
   {
    "id": 83646,

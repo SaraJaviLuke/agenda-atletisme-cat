@@ -1,5 +1,69 @@
 [
  {
+  "at": "2026-12-16T07:00:31Z",
+  "type": "inscrits",
+  "id": 87556,
+  "title": "3a Jornada Llançaments Llargs d’Hivern Sub 18-20",
+  "start": "2026-12-19",
+  "cats": [
+   "sub18",
+   "sub20"
+  ],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261219-controlsllancamentssub1820inscrits.pdf"
+ },
+ {
+  "at": "2026-12-16T07:00:31Z",
+  "type": "horari",
+  "id": 87556,
+  "title": "3a Jornada Llançaments Llargs d’Hivern Sub 18-20",
+  "start": "2026-12-19",
+  "cats": [
+   "sub18",
+   "sub20"
+  ],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-controlsllancaments.pdf"
+ },
+ {
+  "at": "2026-12-16T07:00:31Z",
+  "type": "inscrits",
+  "id": 87557,
+  "title": "1a Jornada Llançaments Llargs d’Hivern Absoluta",
+  "start": "2026-12-19",
+  "cats": [
+   "absolut"
+  ],
+  "modalitats": [
+   "Aire Lliure"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261219-controlsllancamentsabsolutsinscrits.pdf"
+ },
+ {
+  "at": "2026-12-16T07:00:31Z",
+  "type": "horari",
+  "id": 87557,
+  "title": "1a Jornada Llançaments Llargs d’Hivern Absoluta",
+  "start": "2026-12-19",
+  "cats": [
+   "absolut"
+  ],
+  "modalitats": [
+   "Aire Lliure"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-controlsllancaments.pdf"
+ },
+ {
   "at": "2026-12-15T14:02:20Z",
   "type": "inscrits",
   "id": 86659,
