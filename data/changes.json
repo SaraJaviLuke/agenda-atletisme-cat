@@ -1,5 +1,32 @@
 [
  {
+  "at": "2026-12-17T13:23:13Z",
+  "type": "horari",
+  "id": 88138,
+  "title": "Festa Atlètica d’Hivern Agrupa",
+  "start": "2026-12-19",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70745"
+ },
+ {
+  "at": "2026-12-17T13:23:13Z",
+  "type": "horari",
+  "id": 87555,
+  "title": "2n Control d’Hivern CA Figueres",
+  "start": "2026-12-19",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70929"
+ },
+ {
   "at": "2026-12-16T18:03:59Z",
   "type": "lloc",
   "id": 89509,

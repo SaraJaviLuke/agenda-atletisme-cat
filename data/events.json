@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:16:54Z",
+ "updated": "2026-12-17T13:23:13Z",
  "count": 270,
  "events": [
   {
@@ -756,9 +756,15 @@
    "venue": "Figueres (Estadi Municipal Albert Gurt)",
    "address": "Avinguda Olimpia, s/n, 17600",
    "organizer": "CA Figueres",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-12-14 09:28:18"
+   "links": [
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70929",
+     "type": "directe"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-17 09:32:35"
   },
   {
    "id": 90401,
@@ -837,7 +843,7 @@
    "organizer": "Real Federación Española de Atletismo",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-05 11:45:02"
+   "modified": "2026-12-17 10:35:54"
   },
   {
    "id": 87379,
@@ -948,9 +954,15 @@
    "venue": "Barcelona (Estadi Joan Serrahima)",
    "address": "Estadi Municipal Joan Serrahima Camí del Polvorí, 5-7 - Barcelona",
    "organizer": "AA Catalunya",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-11 11:31:38"
+   "links": [
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70745",
+     "type": "directe"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-17 13:14:58"
   },
   {
    "id": 90208,
