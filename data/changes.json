@@ -1,5 +1,19 @@
 [
  {
+  "at": "2026-12-17T19:06:08Z",
+  "type": "horari",
+  "id": 90208,
+  "title": "Trofeu Nadal CN Reus Ploms",
+  "start": "2026-12-19",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT71031"
+ },
+ {
   "at": "2026-12-17T13:23:13Z",
   "type": "horari",
   "id": 88138,

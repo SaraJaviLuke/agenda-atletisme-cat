@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:23:13Z",
+ "updated": "2026-12-17T19:06:08Z",
  "count": 270,
  "events": [
   {
@@ -980,9 +980,15 @@
    "venue": "Reus (Estadi Club Natació Reus Ploms)",
    "address": "Avinguda Marià Fortuny, 5, 43204",
    "organizer": "CN Reus Ploms",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-12-01 09:40:20"
+   "links": [
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT71031",
+     "type": "directe"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-17 19:23:06"
   },
   {
    "id": 89987,
