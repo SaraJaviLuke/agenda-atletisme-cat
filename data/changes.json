@@ -1,5 +1,37 @@
 [
  {
+  "at": "2026-12-18T09:47:56Z",
+  "type": "horari",
+  "id": 90208,
+  "title": "Trofeu Nadal CN Reus Ploms",
+  "start": "2026-12-19",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261219-trofeunadalcnrp.pdf"
+ },
+ {
+  "at": "2026-12-18T09:47:56Z",
+  "type": "horari",
+  "id": 90401,
+  "title": "2n Trofeu Nadal + Control de Proves Combinades sub16-18-20 F",
+  "start": "2026-12-19",
+  "cats": [
+   "sub16",
+   "sub18",
+   "sub20"
+  ],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT71029"
+ },
+ {
   "at": "2026-12-17T19:06:08Z",
   "type": "horari",
   "id": 90208,

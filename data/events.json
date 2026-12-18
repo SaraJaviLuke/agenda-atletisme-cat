@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:28:16Z",
+ "updated": "2026-12-18T09:47:56Z",
  "count": 270,
  "events": [
   {
@@ -786,9 +786,15 @@
    "venue": "Lleida (Estadi Municipal Les Basses)",
    "address": "Parc Alcalde Pons",
    "organizer": "Lleida UA",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-12-07 11:10:19"
+   "links": [
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT71029",
+     "type": "directe"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-18 09:38:27"
   },
   {
    "id": 87556,
@@ -982,13 +988,18 @@
    "organizer": "CN Reus Ploms",
    "links": [
     {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261219-trofeunadalcnrp.pdf",
+     "type": "horari"
+    },
+    {
      "text": "Resultats en directe",
      "url": "https://rfealive.me/Results/Schedule?chid=2026CAT71031",
      "type": "directe"
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-17 19:23:06"
+   "modified": "2026-12-18 10:02:55"
   },
   {
    "id": 89987,
