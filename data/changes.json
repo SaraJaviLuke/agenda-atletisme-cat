@@ -1,5 +1,123 @@
 [
  {
+  "at": "2026-12-18T16:21:06Z",
+  "type": "horari",
+  "id": 87380,
+  "title": "Control Sub 16-18 ST (3a Jornada)",
+  "start": "2026-12-20",
+  "cats": [
+   "sub16",
+   "sub18"
+  ],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70765"
+ },
+ {
+  "at": "2026-12-18T16:21:06Z",
+  "type": "horari",
+  "id": 87381,
+  "title": "Control Absolut-Sub20 ST (3a Jornada)",
+  "start": "2026-12-20",
+  "cats": [
+   "sub20",
+   "absolut"
+  ],
+  "modalitats": [
+   "Pista Coberta"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70826"
+ },
+ {
+  "at": "2026-12-18T16:21:06Z",
+  "type": "horari",
+  "id": 86659,
+  "title": "Campionat de Catalunya de Cros (totes les categories) (11è Cros ATE de Tortosa – GP Eduard Fornós)",
+  "start": "2026-12-20",
+  "cats": [
+   "sub16",
+   "sub18",
+   "sub20",
+   "sub23",
+   "absolut"
+  ],
+  "modalitats": [
+   "Cros",
+   "Màster"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://sportmaniacs.com/es/services/inscription/campionat-de-catalunya-de-cros---xi-cros-ciutat-de-tortosa--gp-eduard-fornos"
+ },
+ {
+  "at": "2026-12-18T16:21:06Z",
+  "type": "horari",
+  "id": 87378,
+  "title": "Control de Proves Combinades Sub20-Sub23-Absolut ST",
+  "start": "2026-12-19",
+  "cats": [
+   "sub20",
+   "sub23",
+   "absolut"
+  ],
+  "modalitats": [
+   "Pista Coberta"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT71035"
+ },
+ {
+  "at": "2026-12-18T16:21:06Z",
+  "type": "horari",
+  "id": 87377,
+  "title": "Control de Nadal de Promoció FCA Sub 8-10-12-14 ST",
+  "start": "2026-12-19",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70748"
+ },
+ {
+  "at": "2026-12-18T16:21:06Z",
+  "type": "horari",
+  "id": 87379,
+  "title": "Control Absolut-Sub20 ST (2a Jornada)",
+  "start": "2026-12-19",
+  "cats": [
+   "sub20",
+   "absolut"
+  ],
+  "modalitats": [
+   "Pista Coberta"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70802"
+ },
+ {
+  "at": "2026-12-18T16:21:06Z",
+  "type": "horari",
+  "id": 90401,
+  "title": "2n Trofeu Nadal + Control de Proves Combinades sub16-18-20 F",
+  "start": "2026-12-19",
+  "cats": [
+   "sub16",
+   "sub18",
+   "sub20"
+  ],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261219-trofeunadallleida.pdf"
+ },
+ {
   "at": "2026-12-18T09:47:56Z",
   "type": "horari",
   "id": 90208,

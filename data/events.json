@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:47:56Z",
+ "updated": "2026-12-18T16:21:06Z",
  "count": 270,
  "events": [
   {
@@ -788,13 +788,18 @@
    "organizer": "Lleida UA",
    "links": [
     {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261219-trofeunadallleida.pdf",
+     "type": "horari"
+    },
+    {
      "text": "Resultats en directe",
      "url": "https://rfealive.me/Results/Schedule?chid=2026CAT71029",
      "type": "directe"
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-18 09:38:27"
+   "modified": "2026-12-18 13:03:55"
   },
   {
    "id": 87556,
@@ -879,10 +884,15 @@
      "text": "Atletes inscrits",
      "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261219-controlsabsolutsub20pcinscrits.pdf",
      "type": "inscrits"
+    },
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70802",
+     "type": "directe"
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-16 16:26:51"
+   "modified": "2026-12-18 12:03:02"
   },
   {
    "id": 87377,
@@ -910,10 +920,15 @@
      "text": "Atletes inscrits",
      "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261219-controlnadal8101214pcinscrits.pdf",
      "type": "inscrits"
+    },
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70748",
+     "type": "directe"
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-16 18:28:31"
+   "modified": "2026-12-18 11:55:58"
   },
   {
    "id": 87378,
@@ -939,10 +954,15 @@
      "text": "Atletes admesos",
      "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-2026121920-controlcombinadess2023absolutpcinscrits.pdf",
      "type": "inscrits"
+    },
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT71035",
+     "type": "directe"
     }
    ],
-   "hasHorari": false,
-   "modified": "2026-12-16 18:25:25"
+   "hasHorari": true,
+   "modified": "2026-12-18 11:56:57"
   },
   {
    "id": 88138,
@@ -1047,10 +1067,15 @@
      "text": "Atletes inscrits",
      "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261220-catcrosinscrits.pdf",
      "type": "inscrits"
+    },
+    {
+     "text": "Resultats en directe",
+     "url": "https://sportmaniacs.com/es/services/inscription/campionat-de-catalunya-de-cros---xi-cros-ciutat-de-tortosa--gp-eduard-fornos",
+     "type": "directe"
     }
    ],
-   "hasHorari": false,
-   "modified": "2026-12-15 13:19:37"
+   "hasHorari": true,
+   "modified": "2026-12-18 12:30:12"
   },
   {
    "id": 87381,
@@ -1080,10 +1105,15 @@
      "text": "Atletes inscrits",
      "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261220-controlsabsolutsub20pcinscrits.pdf",
      "type": "inscrits"
+    },
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70826",
+     "type": "directe"
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-16 16:26:36"
+   "modified": "2026-12-18 12:01:47"
   },
   {
    "id": 87380,
@@ -1114,10 +1144,15 @@
      "text": "Atletes inscrits",
      "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261220-controlssub1618pcinscrits.pdf",
      "type": "inscrits"
+    },
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70765",
+     "type": "directe"
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-16 18:31:01"
+   "modified": "2026-12-18 12:01:09"
   },
   {
    "id": 90694,
