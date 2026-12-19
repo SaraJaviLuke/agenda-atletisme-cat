@@ -1,28 +1,7 @@
 {
- "updated": "2026-12-18T21:13:12Z",
- "count": 270,
+ "updated": "2026-12-19T00:39:55Z",
+ "count": 269,
  "events": [
-  {
-   "id": 87551,
-   "title": "Control de Promoció i Absolut en pista coberta",
-   "url": "https://fcatletisme.cat/event/control-de-promocio-i-absolut-en-pista-coberta-4/",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": null,
-   "modalitats": [
-    "Pista Coberta"
-   ],
-   "cats": [
-    "absolut"
-   ],
-   "championship": false,
-   "venue": "CTEO Ordino",
-   "address": "",
-   "organizer": "Federació Andorrana d’Atletisme",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-11-09 09:08:16"
-  },
   {
    "id": 83644,
    "title": "Campionat d’Espanya de Clubs Màster ST",
