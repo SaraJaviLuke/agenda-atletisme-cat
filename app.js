@@ -11,11 +11,12 @@
     onlyHorari: false,
     q: "",
     lastSeen: saved.lastSeen || null,
+    mine: saved.mine || [],          // competicions marcades amb «Hi vaig»
     showPast: false,
     tab: "agenda",
   };
   const persist = () => localStorage.setItem(LS, JSON.stringify({
-    cats: state.cats, mods: state.mods, unknown: state.unknown, lastSeen: state.lastSeen,
+    cats: state.cats, mods: state.mods, unknown: state.unknown, lastSeen: state.lastSeen, mine: state.mine,
   }));
 
   let EVENTS = [], CHANGES = [], UPDATED = null, pendingSeen = null;
@@ -44,7 +45,7 @@
   function matches(e) {
     if (e.cats.length) {
       if (state.cats.length && !e.cats.some((c) => state.cats.includes(c))) return false;
-    } else if (!state.unknown) return false;
+    } else if (!state.unknown && !state.q) return false;
     if (state.mods.length && !e.modalitats.some((m) => state.mods.includes(m))) return false;
     if (state.onlyHorari && !e.hasHorari) return false;
     if (state.q) {
@@ -133,7 +134,11 @@
   }
 
   // ---------- Agenda ----------
-  function card(e, newIds) {
+  const isMine = (id) => state.mine.includes(id);
+  const mineBtn = (e) => `<button class="minebtn" data-mine="${e.id}" aria-pressed="${isMine(e.id)}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>${isMine(e.id) ? "Hi vaig" : "Hi vaig?"}</button>`;
+
+  function card(e, newIds, top = false) {
     const dt = d(e.start);
     const multi = e.end !== e.start;
     const past = e.end < today;
@@ -143,16 +148,24 @@
       : past ? "" : `<span class="status wait">Horari pendent</span>`;
     const docs = e.links.filter((l) => l !== horari)
       .map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.text)}</a>`).join("");
-    return `<article class="card ev${past ? " past" : ""}" id="ev-${e.id}">
+    const left = daysBetween(today, e.start);
+    const when = top ? `<p class="left">${left <= 0 ? "Avui" : left === 1 ? "Demà" : `D’aquí a ${left} dies`} · ${longDate(e.start)}</p>` : "";
+    const topic = `${NTFY_PREFIX}-c${e.id}`;
+    const alerts = top ? `<details class="mynotif"><summary>Avisos d’aquesta competició</summary>
+        <p>A l’app <b>ntfy</b>, toca <b>+</b> i enganxa aquest nom. Rebràs un avís quan surti o canviï l’horari, la llista d’inscrits o qualsevol document, i si canvia la data o el lloc.</p>
+        <div class="calrow"><code>${topic}</code><button class="btn primary" data-copy="${topic}">Copia el nom</button></div>
+      </details>` : "";
+    return `<article class="card ev${past ? " past" : ""}${isMine(e.id) ? " mine" : ""}" id="${top ? "my" : "ev"}-${e.id}">
       <div class="day${horari ? " ok" : ""}${multi ? " multi" : ""}"><b>${dt.getDate()}${multi ? "–" + d(e.end).getDate() : ""}</b><small>${WD[dt.getDay()]}</small></div>
       <div>
         <h3><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>${newIds.has(e.id) ? '<span class="new">Nova</span>' : ""}</h3>
-        ${e.venue ? `<p class="where">${esc(e.venue)}${e.time ? " · " + e.time + " h" : ""}</p>` : ""}
+        ${when}${e.venue ? `<p class="where">${esc(e.venue)}${e.time ? " · " + e.time + " h" : ""}</p>` : ""}
         <div class="tags">
           ${e.cats.map((c) => `<span class="tag cat t-${c}">${CAT_LABEL[c]}</span>`).join("")}
           ${e.modalitats.map((m) => `<span class="tag mod">${esc(m)}</span>`).join("")}
         </div>
-        ${status || docs ? `<div class="evfoot">${status}${docs}</div>` : ""}
+        <div class="evfoot">${status}${docs}${past && !isMine(e.id) ? "" : mineBtn(e)}</div>
+        ${alerts}
       </div>
     </article>`;
   }
@@ -171,7 +184,13 @@
     const past = list.filter((e) => e.end < today);
     const upcoming = list.filter((e) => e.end >= today);
     const shown = state.showPast ? [...past, ...upcoming] : upcoming;
-    let html = dash(list, upcoming);
+    const mine = EVENTS.filter((e) => isMine(e.id) && e.end >= today);
+    let html = "";
+    if (mine.length) {
+      html += `<h2 class="month mineh">Hi vaig <span>${mine.length} ${mine.length === 1 ? "competició" : "competicions"}</span></h2>`;
+      html += mine.map((e) => card(e, newIds, true)).join("");
+    }
+    html += dash(list, upcoming);
     if (!shown.length) html += `<p class="empty">No hi ha competicions amb aquests filtres.</p>`;
     if (past.length) html += `<button class="more" id="togglePast">${state.showPast ? "Amaga" : "Mostra"} les competicions passades (${past.length})</button>`;
     let curMonth = "";
@@ -188,6 +207,14 @@
     root.innerHTML = html;
     const tp = $("#togglePast");
     if (tp) tp.onclick = () => { state.showPast = !state.showPast; renderAgenda(); };
+    root.querySelectorAll("[data-mine]").forEach((b) => (b.onclick = () => {
+      const id = +b.dataset.mine;
+      const i = state.mine.indexOf(id);
+      i >= 0 ? state.mine.splice(i, 1) : state.mine.push(id);
+      persist(); renderAgenda(); updateBadge();
+      if (i < 0) window.scrollTo({ top: 0, behavior: "smooth" });
+    }));
+    bindCopy(root);
     const gn = $("#goNews");
     if (gn) gn.onclick = () => setTab("news");
     root.querySelectorAll("[data-ev]").forEach((b) => (b.onclick = (ev) => {
@@ -210,7 +237,7 @@
   };
   function relevantChanges() {
     const byId = new Map(EVENTS.map((e) => [e.id, e]));
-    return CHANGES.filter((c) => matches(byId.get(c.id) || { ...c, links: [], hasHorari: false, venue: "" }));
+    return CHANGES.filter((c) => isMine(c.id) || matches(byId.get(c.id) || { ...c, links: [], hasHorari: false, venue: "" }));
   }
   const NTFY_PREFIX = "atletisme-cat-k7x2";
   let notifOpen = false;

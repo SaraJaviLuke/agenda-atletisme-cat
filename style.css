@@ -16,7 +16,7 @@
   --muted: color-mix(in srgb, var(--bg) 50%, var(--ink));
   --ink-2: color-mix(in srgb, var(--bg) 22%, var(--ink));
   --ok-text: color-mix(in srgb, var(--ok) 72%, var(--ink));
-  --sub18: #5b8def; --sub20: #9b7bf0; --sub23: #2fb8b0; --absolut: #f0705a;
+  --sub16: #e2b33c; --sub18: #5b8def; --sub20: #9b7bf0; --sub23: #2fb8b0; --absolut: #f0705a;
   --r: 28px;
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -114,7 +114,7 @@ button.dot:hover::after { transform: scale(1.25); }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
 .tag { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; background: var(--tag); font-size: 12.5px; color: var(--ink-2); }
 .tag.cat::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
-.t-sub18::before { background: var(--sub18) !important; } .t-sub20::before { background: var(--sub20) !important; }
+.t-sub16::before { background: var(--sub16) !important; } .t-sub18::before { background: var(--sub18) !important; } .t-sub20::before { background: var(--sub20) !important; }
 .t-sub23::before { background: var(--sub23) !important; } .t-absolut::before { background: var(--absolut) !important; }
 .tag.mod { background: none; border: 1px solid var(--line); color: var(--muted); }
 .evfoot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13.5px; }
@@ -214,3 +214,18 @@ a.card.sq { display: flex; }
   35% { opacity: .75; transform: rotate(var(--rot, 0deg)) scale(1.04); }
   100% { opacity: 0; transform: rotate(var(--rot, 0deg)) scale(1.12); }
 }
+
+/* «Hi vaig»: competicions marcades */
+.minebtn { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; padding: 6px 13px 6px 10px; border-radius: 999px; border: 1px solid var(--line); background: none; font-size: 13.5px; font-weight: 500; color: var(--muted); }
+.minebtn svg { width: 16px; height: 16px; stroke-width: 2.2; opacity: .5; }
+.minebtn:hover { border-color: var(--dim); color: var(--ink); }
+.minebtn[aria-pressed="true"] { background: var(--ok); border-color: var(--ok); color: var(--on-accent); }
+.minebtn[aria-pressed="true"] svg { opacity: 1; }
+.ev.mine { border-color: color-mix(in srgb, var(--ok) 55%, transparent); }
+.mineh { margin-top: 8px; text-transform: none; }
+.left { margin: 4px 0 0; font-size: 14px; font-weight: 500; color: var(--ok-text); }
+.mynotif { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 14px; }
+.mynotif summary { cursor: pointer; font-weight: 500; color: var(--ink-2); }
+.mynotif p { margin: 8px 0 0; color: var(--muted); }
+.mynotif .calrow { border-top: 0; padding: 10px 0 0; }
+.mynotif code { flex: 1 1 auto; min-width: 0; font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--ink-2); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; overflow-wrap: anywhere; }

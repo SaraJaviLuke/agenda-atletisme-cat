@@ -139,7 +139,7 @@ const NTFY_TITLES = { nova: "Nova competició", horari: "Horari publicat", inscr
 const MESOS = ["de gener", "de febrer", "de març", "d'abril", "de maig", "de juny", "de juliol", "d'agost", "de setembre", "d'octubre", "de novembre", "de desembre"];
 const CAT_NAMES = { sub16: "Sub16", sub18: "Sub18", sub20: "Sub20", sub23: "Sub23", absolut: "Absolut" };
 
-async function notify(changes) {
+export async function notify(changes) {
   const prefix = process.env.NTFY_PREFIX;
   if (!prefix) return;
   const list = changes.filter((c) => NTFY_TITLES[c.type] && c.cats?.length);
@@ -163,6 +163,32 @@ async function notify(changes) {
     }
   }
   console.log(`Notificacions: ${sent} enviades, ${failed} fallides${list.length > MAX ? `, ${list.length - MAX} omeses` : ""}`);
+  await notifyEvents(changes, prefix);
+}
+
+// Un canal per competició (`${prefix}-c<id>`), per a qui l'ha marcat amb «Hi vaig» a la web.
+const EV_TITLES = { horari: "Horari", inscrits: "Llista d'inscrits", document: "Nou document", data: "Canvi de data", lloc: "Canvi de lloc", eliminada: "Competició retirada" };
+async function notifyEvents(changes, prefix) {
+  const list = changes.filter((c) => EV_TITLES[c.type]);
+  const MAX = 60;
+  let sent = 0, failed = 0;
+  for (const c of list.slice(0, MAX)) {
+    const [y, m, dd] = c.start.split("-").map(Number);
+    const lines = [c.title, `${dd} ${MESOS[m - 1]} ${y}`];
+    if (c.type === "data") lines.push(`Abans: ${c.detail.split(" → ")[0]}`);
+    else if (c.detail) lines.push(c.detail);
+    try {
+      const r = await fetch("https://ntfy.sh", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ topic: `${prefix}-c${c.id}`, title: EV_TITLES[c.type], message: lines.join("\n"), click: c.url, priority: 4 }),
+      });
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      sent++;
+    } catch (e) { failed++; console.error(`ntfy c${c.id}: ${e.message}`); }
+    await new Promise((res) => setTimeout(res, 400));
+  }
+  console.log(`Avisos per competició: ${sent} enviats, ${failed} fallits${list.length > MAX ? `, ${list.length - MAX} omesos` : ""}`);
 }
 
 // ---------- iCalendar ----------
