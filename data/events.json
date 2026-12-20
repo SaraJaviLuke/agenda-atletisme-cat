@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T06:31:48Z",
- "count": 263,
+ "updated": "2026-12-20T13:29:46Z",
+ "count": 264,
  "events": [
   {
    "id": 87368,
@@ -528,7 +528,7 @@
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-15 16:43:58"
+   "modified": "2026-12-20 08:50:08"
   },
   {
    "id": 87555,
@@ -622,7 +622,7 @@
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-15 16:43:55"
+   "modified": "2026-12-20 08:52:21"
   },
   {
    "id": 83646,
@@ -681,7 +681,7 @@
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-18 12:03:02"
+   "modified": "2026-12-20 11:37:58"
   },
   {
    "id": 87377,
@@ -717,7 +717,7 @@
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-18 11:55:58"
+   "modified": "2026-12-20 11:37:31"
   },
   {
    "id": 87378,
@@ -777,7 +777,7 @@
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-17 13:14:58"
+   "modified": "2026-12-20 08:46:37"
   },
   {
    "id": 90208,
@@ -827,7 +827,7 @@
    "organizer": "FEM – FUNDACIÓ ESCLEROSI MÚLTIPLE",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-25 11:12:48"
+   "modified": "2026-12-20 11:49:23"
   },
   {
    "id": 86659,
@@ -864,7 +864,7 @@
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-18 12:30:12"
+   "modified": "2026-12-20 11:49:58"
   },
   {
    "id": 87381,
@@ -2171,6 +2171,25 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-12-16 19:02:09"
+  },
+  {
+   "id": 86658,
+   "title": "43è Cros de Vila-seca",
+   "url": "https://fcatletisme.cat/event/43e-cros-de-vila-seca/",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "time": null,
+   "modalitats": [
+    "Cros"
+   ],
+   "cats": [],
+   "championship": false,
+   "venue": "Vila-seca",
+   "address": "",
+   "organizer": "CA Vila-seca",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-20 12:13:26"
   },
   {
    "id": 86667,

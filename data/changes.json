@@ -1,5 +1,18 @@
 [
  {
+  "at": "2026-12-20T13:29:46Z",
+  "type": "nova",
+  "id": 86658,
+  "title": "43è Cros de Vila-seca",
+  "start": "2027-02-07",
+  "cats": [],
+  "modalitats": [
+   "Cros"
+  ],
+  "detail": "Vila-seca",
+  "url": "https://fcatletisme.cat/event/43e-cros-de-vila-seca/"
+ },
+ {
   "at": "2026-12-18T16:21:06Z",
   "type": "horari",
   "id": 87380,
