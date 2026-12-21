@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:14:30Z",
+ "updated": "2026-12-21T19:13:23Z",
  "count": 261,
  "events": [
   {
@@ -1088,12 +1088,12 @@
     "sub20"
    ],
    "championship": false,
-   "venue": "Cornellà de Llobregat (Estadi Municipal Pilar Pons)",
-   "address": "Carrer del Rugby, s/n - Cornellà de Llobregat",
-   "organizer": "Cornellà At.",
+   "venue": "a designar",
+   "address": "",
+   "organizer": "a designar",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-12-10 11:18:35"
+   "modified": "2026-12-21 11:02:17"
   },
   {
    "id": 87386,
@@ -1837,12 +1837,12 @@
     "absolut"
    ],
    "championship": false,
-   "venue": "Cornellà de Llobregat (Estadi Municipal Pilar Pons)",
-   "address": "Carrer del Rugby, s/n - Cornellà de Llobregat",
-   "organizer": "Cornellà At.",
+   "venue": "a designar",
+   "address": "",
+   "organizer": "a designar",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-12-10 11:20:47"
+   "modified": "2026-12-21 11:02:50"
   },
   {
    "id": 87406,
