@@ -1,77 +1,7 @@
 {
- "updated": "2026-12-20T22:31:22Z",
- "count": 264,
+ "updated": "2026-12-21T02:16:52Z",
+ "count": 261,
  "events": [
-  {
-   "id": 87368,
-   "title": "10a Mitja Marató de Figueres i 10 Km de Figueres (Campionat Gironí de 10 Km)",
-   "url": "https://fcatletisme.cat/event/10a-mitja-marato-de-figueres-i-10-km-de-figueres/",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": null,
-   "modalitats": [
-    "Ruta"
-   ],
-   "cats": [],
-   "championship": true,
-   "venue": "Figueres",
-   "address": "",
-   "organizer": "AA Mitja Marató de Figueres",
-   "links": [
-    {
-     "text": "Atletes inscrits Campionat Gironí de 10 Km",
-     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20261206-territgirona10kinscrits.pdf",
-     "type": "inscrits"
-    }
-   ],
-   "hasHorari": false,
-   "modified": "2026-12-06 12:34:42"
-  },
-  {
-   "id": 87369,
-   "title": "1a Jornada Trofeu Natàlia Amiel ST",
-   "url": "https://fcatletisme.cat/event/1a-jornada-trofeu-natalia-amiel-st-2/",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": null,
-   "modalitats": [
-    "Pista Coberta",
-    "Promoció"
-   ],
-   "cats": [],
-   "championship": false,
-   "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
-   "address": "Camí de Can Quadres, 190 - Sabadell",
-   "organizer": "Joventut Atlètica Sabadell",
-   "links": [
-    {
-     "text": "Resultats en directe",
-     "url": "https://rfealive.me/Results/Schedule?chid=2026CAT70829",
-     "type": "directe"
-    }
-   ],
-   "hasHorari": true,
-   "modified": "2026-12-10 17:54:26"
-  },
-  {
-   "id": 87367,
-   "title": "47a Cursa de Sant Andreu (5 Km)",
-   "url": "https://fcatletisme.cat/event/47a-cursa-de-sant-andreu-5-km/",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": null,
-   "modalitats": [
-    "Ruta"
-   ],
-   "cats": [],
-   "championship": false,
-   "venue": "Barcelona",
-   "address": "",
-   "organizer": "CN Sant Andreu",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-12-06 12:33:29"
-  },
   {
    "id": 87553,
    "title": "24 Hores d’Ultrafons en pista de Barcelona [RFEA]",
