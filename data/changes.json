@@ -1,5 +1,438 @@
 [
  {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91142,
+  "title": "39a Milles de Cerdanyola (5 Km)",
+  "start": "2027-11-13",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Cerdanyola del Vallès",
+  "url": "https://fcatletisme.cat/event/39a-milles-de-cerdanyola-5-km/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91139,
+  "title": "Campionat d’Europa Màster de Marató",
+  "start": "2027-10-31",
+  "cats": [],
+  "modalitats": [
+   "Màster",
+   "Ruta"
+  ],
+  "detail": "Lucerna (SUI)",
+  "url": "https://fcatletisme.cat/event/campionat-deuropa-master-de-marato-2/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91136,
+  "title": "Campionat de Catalunya de 10 Km (22a edició 10 Km Urbans de Manresa) (5 i 10 Km)",
+  "start": "2027-10-24",
+  "cats": [],
+  "modalitats": [
+   "Màster",
+   "Ruta"
+  ],
+  "detail": "Manresa",
+  "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-10-km-22a-edicio-10-km-urbans-de-manresa-5-i-10-km/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91133,
+  "title": "Campionat de Catalunya de 5 Km (12a Cursa 5 Km i 14a Cursa 10 Km Ciutat de Vilanova)",
+  "start": "2027-05-16",
+  "cats": [],
+  "modalitats": [
+   "Màster",
+   "Ruta"
+  ],
+  "detail": "Vilanova i la Geltrú",
+  "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-5-km-12a-cursa-5-km-i-14a-cursa-10-km-ciutat-de-vilanova/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91131,
+  "title": "40a Cursa Popular Nou Barris (5 i 10 km)",
+  "start": "2027-05-16",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Barcelona",
+  "url": "https://fcatletisme.cat/event/40a-cursa-popular-nou-barris-5-i-10-km/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91129,
+  "title": "18a Run Festival Tossa de Mar (5, 10, 21 Km) (Circuits no homologats)",
+  "start": "2027-05-16",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Tossa de Mar",
+  "url": "https://fcatletisme.cat/event/18a-run-festival-tossa-de-mar-5-10-21-km-circuits-no-homologats/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91127,
+  "title": "27a Cursa Delta Prat (5 i 10 Km)",
+  "start": "2027-05-09",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "El Prat de Llobregat",
+  "url": "https://fcatletisme.cat/event/27a-cursa-delta-prat-5-i-10-km/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91122,
+  "title": "Campionat de Catalunya de Milla (10a Milla Urbana Ciutat de Badalona)",
+  "start": "2027-04-25",
+  "cats": [],
+  "modalitats": [
+   "Màster",
+   "Ruta"
+  ],
+  "detail": "Badalona",
+  "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-milla-10a-milla-urbana-ciutat-de-badalona/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91124,
+  "title": "22a Marató del Mediterrani RACC (5k-10k-Mitja Marató)",
+  "start": "2027-04-25",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Castelldefels",
+  "url": "https://fcatletisme.cat/event/22a-marato-del-mediterrani-racc-5k-10k-mitja-marato/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91119,
+  "title": "Campionat d’Europa de Ruta",
+  "start": "2027-04-17",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Belgrado (SRB)",
+  "url": "https://fcatletisme.cat/event/campionat-deuropa-de-ruta/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91117,
+  "title": "32a Mitja Marató del Pla de l’Estany",
+  "start": "2027-04-04",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Banyoles",
+  "url": "https://fcatletisme.cat/event/32a-mitja-marato-del-pla-de-lestany/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91115,
+  "title": "27a Cursa de Martorell (5 Km)",
+  "start": "2027-04-04",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Martorell",
+  "url": "https://fcatletisme.cat/event/27a-cursa-de-martorell-5-km/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91111,
+  "title": "Campionat d’Espanya Màster de Milla en Ruta",
+  "start": "2027-04-03",
+  "cats": [],
+  "modalitats": [
+   "Màster",
+   "Ruta"
+  ],
+  "detail": "Sarón (Cantabria)",
+  "url": "https://fcatletisme.cat/event/campionat-despanya-master-de-milla-en-ruta-2/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91113,
+  "title": "Campionat d’Espanya de 50 i 100 Km Absolut i Màster",
+  "start": "2027-04-03",
+  "cats": [
+   "absolut"
+  ],
+  "modalitats": [
+   "Màster",
+   "Ruta"
+  ],
+  "detail": "Burjassot (València)",
+  "url": "https://fcatletisme.cat/event/campionat-despanya-de-50-i-100-km-absolut-i-master-2/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91109,
+  "title": "Campionat del Món en Ruta",
+  "start": "2027-03-28",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Yangzhou (CHN)",
+  "url": "https://fcatletisme.cat/event/campionat-del-mon-en-ruta-2/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91105,
+  "title": "Campionat de Catalunya de Marató (Zurich Marató de Barcelona) (RFEA)",
+  "start": "2027-03-14",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Barcelona",
+  "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-marato-zurich-marato-de-barcelona-rfea/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91101,
+  "title": "38a Mitja Marató Ciutat de Balaguer",
+  "start": "2027-03-07",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Balaguer",
+  "url": "https://fcatletisme.cat/event/38a-mitja-marato-ciutat-de-balaguer/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91103,
+  "title": "31a Mitja Marató de La Garrotxa",
+  "start": "2027-03-07",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Olot",
+  "url": "https://fcatletisme.cat/event/31a-mitja-marato-de-la-garrotxa/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91097,
+  "title": "27a Mitja Marató de Terrassa (RFEA)",
+  "start": "2027-02-28",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Terrassa",
+  "url": "https://fcatletisme.cat/event/27a-mitja-marato-de-terrassa-rfea/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91099,
+  "title": "21a Cursa Santi Centelles (5 Km)",
+  "start": "2027-02-28",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Terrassa",
+  "url": "https://fcatletisme.cat/event/21a-cursa-santi-centelles-5-km/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91095,
+  "title": "Campionat d’Espanya en Ruta (Mitja Marató Absolut i Màster, 5 Km i Milla Absolut)",
+  "start": "2027-02-27",
+  "cats": [
+   "absolut"
+  ],
+  "modalitats": [
+   "Màster",
+   "Ruta"
+  ],
+  "detail": "A Coruña",
+  "url": "https://fcatletisme.cat/event/campionat-despanya-en-ruta-mitja-marato-absolut-i-master-5-km-i-milla-absolut-3/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "lloc",
+  "id": 89503,
+  "title": "Control de Promoció d’Hivern",
+  "start": "2027-02-21",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Granollers (Estadi Municipal)",
+  "url": "https://fcatletisme.cat/event/control-de-promocio-dhivern-4/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "lloc",
+  "id": 89497,
+  "title": "4a Jornada Llançaments Llargs d’Hivern Sub14",
+  "start": "2027-02-21",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Granollers (Estadi Municipal)",
+  "url": "https://fcatletisme.cat/event/4a-jornada-llancaments-llargs-dhivern-sub14-2/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91091,
+  "title": "Hyundai Mitja Marató de Barcelona by Brooks (RFEA)",
+  "start": "2027-02-14",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Barcelona",
+  "url": "https://fcatletisme.cat/event/hyundai-mitja-marato-de-barcelona-by-brooks-rfea/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91093,
+  "title": "Campionat d’Espanya de 10 Km Absolut i Màster",
+  "start": "2027-02-14",
+  "cats": [
+   "absolut"
+  ],
+  "modalitats": [
+   "Màster",
+   "Ruta"
+  ],
+  "detail": "Valladolid",
+  "url": "https://fcatletisme.cat/event/campionat-despanya-de-10-km-absolut-i-master-4/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91088,
+  "title": "14a Mitja Marató Colomenca + Cursa de 10 Km",
+  "start": "2027-02-07",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Santa Coloma de Gramenet",
+  "url": "https://fcatletisme.cat/event/14a-mitja-marato-colomenca-cursa-de-10-km/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91085,
+  "title": "Campionat de Catalunya de Mitja Marató (40a Mitja Sant Cugat)",
+  "start": "2027-01-31",
+  "cats": [],
+  "modalitats": [
+   "Màster",
+   "Ruta"
+  ],
+  "detail": "Sant Cugat del Vallès",
+  "url": "https://fcatletisme.cat/event/campionat-de-catalunya-de-mitja-marato-40a-mitja-sant-cugat/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91081,
+  "title": "48a Cursa Moritz Sant Antoni (5 i 10 Km)",
+  "start": "2027-01-31",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Barcelona",
+  "url": "https://fcatletisme.cat/event/48a-cursa-moritz-sant-antoni-5-i-10-km/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91083,
+  "title": "11a Agro-Llobera Cursa Sant Blai (5 i 10 Km)",
+  "start": "2027-01-31",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "El Palau d’Anglesola",
+  "url": "https://fcatletisme.cat/event/11a-agro-llobera-cursa-sant-blai-5-i-10-km/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91077,
+  "title": "41a Mitja Marató Granollers-Les Franqueses-La Garriga (RFEA)",
+  "start": "2027-01-24",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Granollers",
+  "url": "https://fcatletisme.cat/event/41a-mitja-marato-granollers-les-franqueses-la-garriga-rfea/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91075,
+  "title": "7a Cursa Mercabarna (5 i 10 Km)",
+  "start": "2027-01-17",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Instal·lacions Mercabarna Zona Franca",
+  "url": "https://fcatletisme.cat/event/7a-cursa-mercabarna-5-i-10-km-2/"
+ },
+ {
+  "at": "2026-12-22T16:55:25Z",
+  "type": "nova",
+  "id": 91073,
+  "title": "43a Mitja Marató de Sitges i 15è Quart de Marató RACC",
+  "start": "2027-01-10",
+  "cats": [],
+  "modalitats": [
+   "Ruta"
+  ],
+  "detail": "Sitges",
+  "url": "https://fcatletisme.cat/event/43a-mitja-marato-de-sitges-i-15e-quart-de-marato-racc/"
+ },
+ {
   "at": "2026-12-21T19:13:23Z",
   "type": "lloc",
   "id": 89487,
