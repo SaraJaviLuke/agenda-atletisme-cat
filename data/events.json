@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T02:31:59Z",
- "count": 291,
+ "updated": "2026-12-23T10:20:25Z",
+ "count": 293,
  "events": [
   {
    "id": 87553,
@@ -891,7 +891,7 @@
    "organizer": "Dinami-k CA Vilanova",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-12-12 22:07:36"
+   "modified": "2026-12-23 09:35:42"
   },
   {
    "id": 83089,
@@ -1351,6 +1351,26 @@
    "modified": "2026-11-16 11:54:06"
   },
   {
+   "id": 91169,
+   "title": "Campionat Territorial de Proves Combinades d’Hivern",
+   "url": "https://fcatletisme.cat/event/campionat-territorial-de-proves-combinades-dhivern-7/",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "time": null,
+   "modalitats": [
+    "Aire Lliure",
+    "Promoció"
+   ],
+   "cats": [],
+   "championship": true,
+   "venue": "Tarragona (Estadi Natalia Rodríguez)",
+   "address": "Anella Mediterrànea, 43006",
+   "organizer": "CA Tarragona",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-23 10:27:30"
+  },
+  {
    "id": 89491,
    "title": "Control de Promoció d’Hivern",
    "url": "https://fcatletisme.cat/event/control-de-promocio-dhivern/",
@@ -1369,6 +1389,26 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-12-22 17:28:15"
+  },
+  {
+   "id": 91164,
+   "title": "Control de Velocitat i Perxa",
+   "url": "https://fcatletisme.cat/event/control-de-velocitat-i-perxa/",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "time": null,
+   "modalitats": [
+    "Aire Lliure",
+    "Promoció"
+   ],
+   "cats": [],
+   "championship": false,
+   "venue": "Tarragona (Estadi Natalia Rodríguez)",
+   "address": "Anella Mediterrànea, 43006",
+   "organizer": "CA Tarragona",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-23 10:05:01"
   },
   {
    "id": 87389,
@@ -2119,40 +2159,9 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [
-    {
-     "text": "Presentació Míting Internacional",
-     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270206-presentaciomitingpc.pdf",
-     "type": "reglament"
-    },
-    {
-     "text": "Reglament",
-     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270206-mitingpcreglament.pdf",
-     "type": "reglament"
-    },
-    {
-     "text": "Reglamento",
-     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270206-mitingpcreglamento.pdf",
-     "type": "reglament"
-    },
-    {
-     "text": "Regulations",
-     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270206-mitingpcregulations.pdf",
-     "type": "reglament"
-    },
-    {
-     "text": "Information of interest",
-     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270206-mitingpcinformationofinterest.pdf",
-     "type": "reglament"
-    },
-    {
-     "text": "Hotel information",
-     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270206-mitingpchotelinformation.pdf",
-     "type": "reglament"
-    }
-   ],
+   "links": [],
    "hasHorari": false,
-   "modified": "2026-12-14 11:45:04"
+   "modified": "2026-12-23 11:14:52"
   },
   {
    "id": 89495,

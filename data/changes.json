@@ -1,5 +1,33 @@
 [
  {
+  "at": "2026-12-23T10:20:25Z",
+  "type": "nova",
+  "id": 91164,
+  "title": "Control de Velocitat i Perxa",
+  "start": "2027-01-16",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Tarragona (Estadi Natalia Rodríguez)",
+  "url": "https://fcatletisme.cat/event/control-de-velocitat-i-perxa/"
+ },
+ {
+  "at": "2026-12-23T10:20:25Z",
+  "type": "nova",
+  "id": 91169,
+  "title": "Campionat Territorial de Proves Combinades d’Hivern",
+  "start": "2027-01-16",
+  "cats": [],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Tarragona (Estadi Natalia Rodríguez)",
+  "url": "https://fcatletisme.cat/event/campionat-territorial-de-proves-combinades-dhivern-7/"
+ },
+ {
   "at": "2026-12-22T16:55:25Z",
   "type": "nova",
   "id": 91142,
