@@ -1,5 +1,19 @@
 [
  {
+  "at": "2026-12-29T13:39:48Z",
+  "type": "inscrits",
+  "id": 87383,
+  "title": "Campionat de Catalunya de Clubs Màster ST",
+  "start": "2027-01-03",
+  "cats": [],
+  "modalitats": [
+   "Màster",
+   "Pista Coberta"
+  ],
+  "detail": "Clubs participants",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/comunicat42-26.pdf"
+ },
+ {
   "at": "2026-12-23T10:20:25Z",
   "type": "nova",
   "id": 91164,

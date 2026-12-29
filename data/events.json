@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:47:12Z",
+ "updated": "2026-12-29T13:39:48Z",
  "count": 277,
  "events": [
   {
@@ -599,9 +599,15 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
+   "links": [
+    {
+     "text": "Clubs participants",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/comunicat42-26.pdf",
+     "type": "inscrits"
+    }
+   ],
    "hasHorari": false,
-   "modified": "2026-12-10 09:01:27"
+   "modified": "2026-12-29 11:11:14"
   },
   {
    "id": 87384,
@@ -1407,7 +1413,7 @@
    "organizer": "Federació Catalana d’Atletisme",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-11-10 13:51:28"
+   "modified": "2026-12-29 11:10:40"
   },
   {
    "id": 87418,
