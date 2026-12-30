@@ -1,5 +1,130 @@
 [
  {
+  "at": "2026-12-30T01:58:19Z",
+  "type": "lloc",
+  "id": 89487,
+  "title": "5a Jornada Llançaments Llargs d’Hivern Absoluta",
+  "start": "2027-01-31",
+  "cats": [
+   "absolut"
+  ],
+  "modalitats": [
+   "Aire Lliure"
+  ],
+  "detail": "El Vendrell (Estadi Municipal d’Atletisme)",
+  "url": "https://fcatletisme.cat/event/5a-jornada-llancaments-llargs-dhivern-absoluta-2/"
+ },
+ {
+  "at": "2026-12-30T01:58:19Z",
+  "type": "lloc",
+  "id": 89485,
+  "title": "4a Jornada Llançaments Llargs d’Hivern Absoluta",
+  "start": "2027-01-24",
+  "cats": [
+   "absolut"
+  ],
+  "modalitats": [
+   "Aire Lliure"
+  ],
+  "detail": "Santa Coloma de Gramenet (Camp d’Atletisme Antoni Amorós)",
+  "url": "https://fcatletisme.cat/event/4a-jornada-llancaments-llargs-dhivern-absoluta-2/"
+ },
+ {
+  "at": "2026-12-30T01:58:19Z",
+  "type": "lloc",
+  "id": 89474,
+  "title": "4a Jornada Llançaments Llargs d’Hivern Sub 18-20",
+  "start": "2027-01-10",
+  "cats": [
+   "sub18",
+   "sub20"
+  ],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "Amposta (Estadi Municipal)",
+  "url": "https://fcatletisme.cat/event/4a-jornada-llancaments-llargs-dhivern-sub-18-20-2/"
+ },
+ {
+  "at": "2026-12-30T01:58:19Z",
+  "type": "data",
+  "id": 89474,
+  "title": "4a Jornada Llançaments Llargs d’Hivern Sub 18-20",
+  "start": "2027-01-10",
+  "cats": [
+   "sub18",
+   "sub20"
+  ],
+  "modalitats": [
+   "Aire Lliure",
+   "Promoció"
+  ],
+  "detail": "2027-01-09 → 2027-01-10",
+  "url": "https://fcatletisme.cat/event/4a-jornada-llancaments-llargs-dhivern-sub-18-20-2/"
+ },
+ {
+  "at": "2026-12-30T01:58:19Z",
+  "type": "lloc",
+  "id": 89476,
+  "title": "2a Jornada Llançaments Llargs d’Hivern Absoluta",
+  "start": "2027-01-10",
+  "cats": [
+   "absolut"
+  ],
+  "modalitats": [
+   "Aire Lliure"
+  ],
+  "detail": "Amposta (Estadi Municipal)",
+  "url": "https://fcatletisme.cat/event/2a-jornada-llancaments-llargs-dhivern-absoluta-2/"
+ },
+ {
+  "at": "2026-12-30T01:58:19Z",
+  "type": "inscrits",
+  "id": 90531,
+  "title": "Control Màster ST",
+  "start": "2027-01-03",
+  "cats": [],
+  "modalitats": [
+   "Màster",
+   "Pista Coberta"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270103-controlmasterpcinscrits.pdf"
+ },
+ {
+  "at": "2026-12-30T01:58:19Z",
+  "type": "inscrits",
+  "id": 87384,
+  "title": "Control Absolut-Sub20 ST (4a Jornada)",
+  "start": "2027-01-03",
+  "cats": [
+   "sub20",
+   "absolut"
+  ],
+  "modalitats": [
+   "Pista Coberta"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270103-controlsabsolutsub20pcinscrits.pdf"
+ },
+ {
+  "at": "2026-12-30T01:58:19Z",
+  "type": "horari",
+  "id": 87384,
+  "title": "Control Absolut-Sub20 ST (4a Jornada)",
+  "start": "2027-01-03",
+  "cats": [
+   "sub20",
+   "absolut"
+  ],
+  "modalitats": [
+   "Pista Coberta"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-controlsabsolutsub20pc.pdf"
+ },
+ {
   "at": "2026-12-29T13:39:48Z",
   "type": "inscrits",
   "id": 87383,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:39:48Z",
+ "updated": "2026-12-30T01:58:19Z",
  "count": 277,
  "events": [
   {
@@ -627,9 +627,20 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-12-15 12:52:05"
+   "links": [
+    {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-controlsabsolutsub20pc.pdf",
+     "type": "horari"
+    },
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270103-controlsabsolutsub20pcinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-29 14:45:17"
   },
   {
    "id": 90531,
@@ -647,9 +658,15 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Federació Catalana d’Atletisme",
-   "links": [],
+   "links": [
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270103-controlmasterpcinscrits.pdf",
+     "type": "inscrits"
+    }
+   ],
    "hasHorari": false,
-   "modified": "2026-12-10 08:59:47"
+   "modified": "2026-12-29 14:46:50"
   },
   {
    "id": 87558,
@@ -671,29 +688,6 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-11-09 09:08:19"
-  },
-  {
-   "id": 89474,
-   "title": "4a Jornada Llançaments Llargs d’Hivern Sub 18-20",
-   "url": "https://fcatletisme.cat/event/4a-jornada-llancaments-llargs-dhivern-sub-18-20-2/",
-   "start": "2027-01-09",
-   "end": "2027-01-09",
-   "time": null,
-   "modalitats": [
-    "Aire Lliure",
-    "Promoció"
-   ],
-   "cats": [
-    "sub18",
-    "sub20"
-   ],
-   "championship": false,
-   "venue": "a designar",
-   "address": "",
-   "organizer": "a designar",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-12-21 11:02:17"
   },
   {
    "id": 87386,
@@ -747,12 +741,12 @@
     "absolut"
    ],
    "championship": false,
-   "venue": "a designar",
-   "address": "",
-   "organizer": null,
+   "venue": "Amposta (Estadi Municipal)",
+   "address": "Carrer França, 61-73",
+   "organizer": "UA Montsià",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-12-02 11:08:39"
+   "modified": "2026-12-29 14:49:42"
   },
   {
    "id": 91073,
@@ -772,6 +766,29 @@
    "links": [],
    "hasHorari": false,
    "modified": "2026-12-22 12:58:37"
+  },
+  {
+   "id": 89474,
+   "title": "4a Jornada Llançaments Llargs d’Hivern Sub 18-20",
+   "url": "https://fcatletisme.cat/event/4a-jornada-llancaments-llargs-dhivern-sub-18-20-2/",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "time": null,
+   "modalitats": [
+    "Aire Lliure",
+    "Promoció"
+   ],
+   "cats": [
+    "sub18",
+    "sub20"
+   ],
+   "championship": false,
+   "venue": "Amposta (Estadi Municipal)",
+   "address": "Carrer França, 61-73",
+   "organizer": "UA Montsià",
+   "links": [],
+   "hasHorari": false,
+   "modified": "2026-12-29 14:50:21"
   },
   {
    "id": 87388,
@@ -1345,12 +1362,12 @@
     "absolut"
    ],
    "championship": false,
-   "venue": "a designar",
-   "address": "",
-   "organizer": null,
+   "venue": "Santa Coloma de Gramenet (Camp d’Atletisme Antoni Amorós)",
+   "address": "Avinguda Pallaresa, 1-31, 08924",
+   "organizer": "Unió Colomenca At.",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-12-02 11:09:22"
+   "modified": "2026-12-29 14:51:44"
   },
   {
    "id": 86665,
@@ -1572,12 +1589,12 @@
     "absolut"
    ],
    "championship": false,
-   "venue": "a designar",
+   "venue": "El Vendrell (Estadi Municipal d’Atletisme)",
    "address": "",
-   "organizer": "a designar",
+   "organizer": "CA Runners El Vendrell",
    "links": [],
    "hasHorari": false,
-   "modified": "2026-12-21 11:02:50"
+   "modified": "2026-12-29 14:52:53"
   },
   {
    "id": 87406,
