@@ -1,5 +1,119 @@
 [
  {
+  "at": "2026-12-31T15:24:23Z",
+  "type": "horari",
+  "id": 90531,
+  "title": "Control Màster ST",
+  "start": "2027-01-03",
+  "cats": [],
+  "modalitats": [
+   "Màster",
+   "Pista Coberta"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2027CAT71163"
+ },
+ {
+  "at": "2026-12-31T15:24:23Z",
+  "type": "horari",
+  "id": 90531,
+  "title": "Control Màster ST",
+  "start": "2027-01-03",
+  "cats": [],
+  "modalitats": [
+   "Màster",
+   "Pista Coberta"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270103-controlmasterpc.pdf"
+ },
+ {
+  "at": "2026-12-31T15:24:23Z",
+  "type": "horari",
+  "id": 87384,
+  "title": "Control Absolut-Sub20 ST (4a Jornada)",
+  "start": "2027-01-03",
+  "cats": [
+   "sub20",
+   "absolut"
+  ],
+  "modalitats": [
+   "Pista Coberta"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2027CAT71182"
+ },
+ {
+  "at": "2026-12-31T15:24:23Z",
+  "type": "horari",
+  "id": 87383,
+  "title": "Campionat de Catalunya de Clubs Màster ST",
+  "start": "2027-01-03",
+  "cats": [],
+  "modalitats": [
+   "Màster",
+   "Pista Coberta"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2027CAT71161"
+ },
+ {
+  "at": "2026-12-31T15:24:23Z",
+  "type": "inscrits",
+  "id": 87383,
+  "title": "Campionat de Catalunya de Clubs Màster ST",
+  "start": "2027-01-03",
+  "cats": [],
+  "modalitats": [
+   "Màster",
+   "Pista Coberta"
+  ],
+  "detail": "Atletes inscrits",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270103-catclubsmasterpcinscrits.pdf"
+ },
+ {
+  "at": "2026-12-31T15:24:23Z",
+  "type": "horari",
+  "id": 87383,
+  "title": "Campionat de Catalunya de Clubs Màster ST",
+  "start": "2027-01-03",
+  "cats": [],
+  "modalitats": [
+   "Màster",
+   "Pista Coberta"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270103-catclubsmasterpc.pdf"
+ },
+ {
+  "at": "2026-12-31T15:24:23Z",
+  "type": "horari",
+  "id": 87382,
+  "title": "2a Jornada Trofeu Natàlia Amiel ST",
+  "start": "2027-01-02",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Resultats en directe",
+  "url": "https://rfealive.me/Results/Schedule?chid=2027CAT70830"
+ },
+ {
+  "at": "2026-12-31T15:24:23Z",
+  "type": "horari",
+  "id": 87382,
+  "title": "2a Jornada Trofeu Natàlia Amiel ST",
+  "start": "2027-01-02",
+  "cats": [],
+  "modalitats": [
+   "Pista Coberta",
+   "Promoció"
+  ],
+  "detail": "Horari modificat",
+  "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-trofeuamielpromociopc.pdf"
+ },
+ {
   "at": "2026-12-30T01:58:19Z",
   "type": "lloc",
   "id": 89487,

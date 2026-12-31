@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:42:00Z",
+ "updated": "2026-12-31T15:24:23Z",
  "count": 277,
  "events": [
   {
@@ -579,9 +579,20 @@
    "venue": "Sabadell (Pista Coberta de Catalunya Carme Valero)",
    "address": "Camí de Can Quadres, 190 - Sabadell",
    "organizer": "Joventut Atlètica Sabadell",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-12-22 10:53:23"
+   "links": [
+    {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20262027-trofeuamielpromociopc.pdf",
+     "type": "horari"
+    },
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2027CAT70830",
+     "type": "directe"
+    }
+   ],
+   "hasHorari": true,
+   "modified": "2026-12-31 10:39:35"
   },
   {
    "id": 87383,
@@ -601,13 +612,28 @@
    "organizer": "Federació Catalana d’Atletisme",
    "links": [
     {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270103-catclubsmasterpc.pdf",
+     "type": "horari"
+    },
+    {
      "text": "Clubs participants",
      "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/comunicat42-26.pdf",
      "type": "inscrits"
+    },
+    {
+     "text": "Atletes inscrits",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270103-catclubsmasterpcinscrits.pdf",
+     "type": "inscrits"
+    },
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2027CAT71161",
+     "type": "directe"
     }
    ],
-   "hasHorari": false,
-   "modified": "2026-12-29 11:11:14"
+   "hasHorari": true,
+   "modified": "2026-12-31 15:06:59"
   },
   {
    "id": 87384,
@@ -637,10 +663,15 @@
      "text": "Atletes inscrits",
      "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270103-controlsabsolutsub20pcinscrits.pdf",
      "type": "inscrits"
+    },
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2027CAT71182",
+     "type": "directe"
     }
    ],
    "hasHorari": true,
-   "modified": "2026-12-29 14:45:17"
+   "modified": "2026-12-31 15:07:28"
   },
   {
    "id": 90531,
@@ -660,13 +691,23 @@
    "organizer": "Federació Catalana d’Atletisme",
    "links": [
     {
+     "text": "Horari modificat",
+     "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270103-controlmasterpc.pdf",
+     "type": "horari"
+    },
+    {
      "text": "Atletes inscrits",
      "url": "https://fcatletisme.cat/wp-content/uploads/2026/12/reg-20270103-controlmasterpcinscrits.pdf",
      "type": "inscrits"
+    },
+    {
+     "text": "Resultats en directe",
+     "url": "https://rfealive.me/Results/Schedule?chid=2027CAT71163",
+     "type": "directe"
     }
    ],
-   "hasHorari": false,
-   "modified": "2026-12-29 14:46:50"
+   "hasHorari": true,
+   "modified": "2026-12-31 15:06:32"
   },
   {
    "id": 87558,
