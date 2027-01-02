@@ -1,27 +1,7 @@
 {
- "updated": "2027-01-01T19:58:14Z",
- "count": 277,
+ "updated": "2027-01-02T01:15:16Z",
+ "count": 276,
  "events": [
-  {
-   "id": 90774,
-   "title": "Control intern de Perxa",
-   "url": "https://fcatletisme.cat/event/control-intern-de-perxa/",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "time": null,
-   "modalitats": [
-    "Aire Lliure",
-    "Promoció"
-   ],
-   "cats": [],
-   "championship": false,
-   "venue": "Lleida (Estadi Municipal Les Basses)",
-   "address": "Parc Alcalde Pons",
-   "organizer": "Lleida UA",
-   "links": [],
-   "hasHorari": false,
-   "modified": "2026-12-14 13:04:24"
-  },
   {
    "id": 87557,
    "title": "1a Jornada Llançaments Llargs d’Hivern Absoluta",
